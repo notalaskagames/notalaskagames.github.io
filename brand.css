@@ -1,0 +1,164 @@
+/* Official NotAlaska Games Live CRT Brand Stylesheet (Shared Across All Site Pages) */
+:root {
+  --crt-deep: #001259;
+  --crt-mid: #03249B;
+  --bg: #080d22;
+  --surface: #0f1738;
+  --surface-alt: #131e47;
+  --border: #253880;
+  --text: #eef3ff;
+  --muted: #b6c4ea;
+  --banana: #ffd23f;
+  --crimson: #e63946;
+  --ok: #38d39f;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--text);
+  font: 17.5px/1.62 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background:
+    repeating-linear-gradient(
+      0deg,
+      rgba(255,255,255,0.025) 0px,
+      rgba(255,255,255,0.025) 1px,
+      transparent 1px,
+      transparent 4px
+    ),
+    radial-gradient(circle at top center, #0a258c 0%, var(--crt-deep) 45%, var(--bg) 100%);
+  min-height: 100vh;
+}
+main {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 22px 18px 48px;
+}
+a { color: var(--banana); }
+.na-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding-bottom: 16px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--border);
+}
+.na-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--text);
+}
+.na-brand img.na-logo { height: 40px; width: auto; display: block; }
+.na-brand img.na-banana { height: 32px; width: auto; display: block; }
+.na-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 15px;
+}
+.na-nav a {
+  text-decoration: none;
+  font-weight: 700;
+  color: var(--banana);
+}
+.na-nav a:hover { text-decoration: underline; }
+h1 {
+  font-size: clamp(26px, 4vw, 36px);
+  line-height: 1.18;
+  margin: 0 0 14px;
+  color: #ffffff;
+}
+h2 {
+  font-size: 22px;
+  line-height: 1.28;
+  margin-top: 30px;
+  color: var(--banana);
+}
+p { color: var(--text); }
+figure {
+  margin: 24px 0;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+}
+figcaption {
+  font-size: 14.5px;
+  color: var(--muted);
+  margin-top: 8px;
+}
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.grid figure { margin: 0; }
+.v {
+  position: relative;
+  padding-top: 56.25%;
+  margin: 24px 0;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #050816;
+}
+.v iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.more {
+  margin-top: 36px;
+  border-top: 1px solid var(--border);
+  padding-top: 18px;
+}
+.more ul { padding-left: 20px; }
+.more li { margin-bottom: 6px; }
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  padding: 0;
+  list-style: none;
+}
+.cards li {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.cards li:hover {
+  transform: translateY(-2px);
+  border-color: var(--banana);
+}
+.cards a { text-decoration: none; color: var(--text); display: block; padding-bottom: 12px; }
+.cards img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  display: block;
+}
+.cards b {
+  display: block;
+  margin: 10px 12px 4px;
+  color: var(--banana);
+  font-size: 17px;
+}
+.cards span {
+  display: block;
+  margin: 0 12px;
+  font-size: 14.5px;
+  color: var(--muted);
+}
+footer {
+  margin-top: 40px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 14.5px;
+}
+@media (max-width: 600px) {
+  .grid, .cards { grid-template-columns: 1fr; }
+}
