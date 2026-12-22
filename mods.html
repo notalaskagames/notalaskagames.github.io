@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="favicon.jpg">
+  <title>NotAlaska Mods | Custom Comedy Indie Game Mods</title>
+  <meta name="description" content="Custom banana and comedy mods built by NotAlaska Games for weird Unity and Unreal indie games. Clean own-code mods, gameplay demos, and dev collabs.">
+  <link rel="canonical" href="https://notalaskagames.github.io/mods.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://notalaskagames.github.io/mods.html">
+  <meta property="og:site_name" content="NotAlaska Games">
+  <meta property="og:title" content="NotAlaska Mods | Custom Comedy Indie Game Mods">
+  <meta property="og:description" content="Custom banana and comedy mods built by NotAlaska Games for weird Unity and Unreal indie games. Clean own-code mods, gameplay demos, and dev collabs.">
+  <meta property="og:image" content="https://notalaskagames.github.io/media/arachnid-house-fire.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "NotAlaska Mods",
+    "url": "https://notalaskagames.github.io/mods.html",
+    "description": "Custom banana and comedy mods built by NotAlaska Games for weird Unity and Unreal indie games.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "NotAlaska Games",
+      "url": "https://www.youtube.com/@NotAlaskaGames"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --crt-deep: #001259;
+      --crt-mid: #03249B;
+      --bg: #080d22;
+      --surface: #0f1738;
+      --surface-alt: #131e47;
+      --border: #253880;
+      --text: #eef3ff;
+      --muted: #b6c4ea;
+      --banana: #ffd23f;
+      --crimson: #e63946;
+      --ok: #38d39f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--text);
+      font: 17px/1.6 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background:
+        repeating-linear-gradient(
+          0deg,
+          rgba(255,255,255,0.025) 0px,
+          rgba(255,255,255,0.025) 1px,
+          transparent 1px,
+          transparent 4px
+        ),
+        radial-gradient(circle at top center, #0a258c 0%, var(--crt-deep) 45%, var(--bg) 100%);
+      min-height: 100vh;
+    }
+    a { color: var(--banana); }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 24px 18px 48px; }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+    }
+    .brand img.logo { height: 42px; width: auto; display: block; }
+    .brand img.banana { height: 34px; width: auto; display: block; }
+    .nav { display: flex; flex-wrap: wrap; gap: 14px; font-size: 15px; }
+    .nav a { text-decoration: none; font-weight: 600; }
+    .nav a:hover { text-decoration: underline; }
+    .hero {
+      margin-top: 26px;
+      padding: 26px 24px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(3,36,155,0.55), rgba(8,13,34,0.92));
+      box-shadow: 0 12px 32px rgba(0,0,0,0.35);
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--banana);
+      margin-bottom: 8px;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 38px); line-height: 1.15; }
+    h2 { margin: 34px 0 14px; font-size: 24px; line-height: 1.25; }
+    p.lead { margin: 0 0 18px; color: var(--muted); max-width: 740px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 8px;
+      font-weight: 700;
+      text-decoration: none;
+      border: 1px solid transparent;
+      font-size: 15px;
+    }
+    .btn-primary { background: var(--banana); color: #091026; }
+    .btn-secondary { background: rgba(255,255,255,0.06); color: var(--text); border-color: var(--border); }
+    .featured {
+      margin-top: 26px;
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 20px;
+      align-items: center;
+      padding: 20px;
+      border-radius: 12px;
+      border: 1px solid var(--banana);
+      background: linear-gradient(135deg, rgba(255,210,63,0.12), rgba(15,23,56,0.94));
+    }
+    .featured-art {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle, rgba(3,36,155,0.75), rgba(8,13,34,0.95));
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px;
+      min-height: 165px;
+    }
+    .featured-art img { max-height: 118px; width: auto; display: block; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      background: rgba(255,210,63,0.16);
+      color: var(--banana);
+      border: 1px solid rgba(255,210,63,0.45);
+      margin-right: 6px;
+      margin-bottom: 6px;
+    }
+    .badge-collab { background: rgba(56,211,159,0.15); color: var(--ok); border-color: rgba(56,211,159,0.45); }
+    .badge-engine { background: rgba(255,255,255,0.08); color: #d8e2ff; border-color: rgba(255,255,255,0.2); }
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 22px 0 18px;
+    }
+    .filter-btn {
+      cursor: pointer;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font: 600 14px/1 system-ui, sans-serif;
+    }
+    .filter-btn.active {
+      background: var(--banana);
+      color: #081028;
+      border-color: var(--banana);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+    .card {
+      display: flex;
+      flex-direction: column;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+    .card.hidden { display: none; }
+    .card-thumb {
+      width: 100%;
+      aspect-ratio: 16/9;
+      object-fit: cover;
+      display: block;
+      background: #060a1c;
+    }
+    .card-thumb.contain {
+      object-fit: contain;
+      padding: 20px;
+      background: radial-gradient(circle, #06217a, #080d22);
+    }
+    .card-body { padding: 16px; display: flex; flex-direction: column; flex: 1; }
+    .card h3 { margin: 6px 0 8px; font-size: 19px; line-height: 1.25; color: #fff; }
+    .card p { margin: 0 0 14px; font-size: 15px; color: var(--muted); flex: 1; }
+    .card-links { display: flex; flex-wrap: wrap; gap: 12px; font-size: 14px; font-weight: 700; }
+    .rules-strip {
+      margin-top: 34px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .rule-box {
+      padding: 16px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+    }
+    .rule-box b { display: block; color: var(--banana); margin-bottom: 6px; font-size: 16px; }
+    .rule-box p { margin: 0; font-size: 14.5px; color: var(--muted); }
+    footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 14.5px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: space-between;
+    }
+    @media (max-width: 720px) {
+      .featured { grid-template-columns: 1fr; }
+      .grid { grid-template-columns: 1fr; }
+      .rules-strip { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <img class="logo" src="media/notalaska-logo.png" alt="NotAlaska Games">
+        <img class="banana" src="media/notalaska-banana.png" alt="NotAlaska Banana">
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="weird-indie-games.html">Weird Indie Hub</a>
+        <a href="mods.html">NotAlaska Mods</a>
+        <a href="break-my-game.html">Break My Game</a>
+        <a href="https://www.youtube.com/@NotAlaskaGames">YouTube</a>
+        <a href="https://store.steampowered.com/curator/46669152-NotAlaska-Games/">Steam Curator</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">
+        <span>NotAlaska Mods</span>
+        <span>|</span>
+        <span>Custom Banana &amp; Comedy Indie Mods</span>
+      </div>
+      <h1>Custom Comedy Mods Built to Break Indie Games</h1>
+      <p class="lead">I am Alaska. I build safe, reversible comedy mods (usually involving bananas or terrible physics decisions) live on the fly for weird Unity, Unreal, and GameMaker indie games. This hub is our dedicated home for clean public mod releases, paired with cross-posts on Nexus Mods, Thunderstore, Steam Workshop, and itch.io.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="break-my-game.html">Devs: Submit Your Game to Break</a>
+        <a class="btn btn-secondary" href="mailto:notalaskaday@gmail.com?subject=NotAlaska%20Mods%20Drop%20Notify&amp;body=Hey%20Alaska%2C%20please%20notify%20me%20when%20the%20first%20NotAlaska%20Mods%20downloads%20drop!">Get Notified on New Mod Drops</a>
+        <a class="btn btn-secondary" href="https://notalaskagames.itch.io/">itch.io Creator Page</a>
+      </div>
+    </section>
+
+    <section class="featured" aria-label="Upcoming Release #1">
+      <div class="featured-art">
+        <img src="media/notalaska-banana.png" alt="Sandwich Simulator Giant Noodle People and Banana Heads mod">
+      </div>
+      <div>
+        <span class="badge">Release #1: Packaging for Nexus &amp; Direct</span>
+        <span class="badge badge-engine">Unreal / UE4SS</span>
+        <h2 style="margin: 6px 0 8px;">Sandwich Simulator: Giant Noodle People &amp; Banana Heads</h2>
+        <p style="margin: 0 0 12px; color: var(--muted);">Clean, own-code UE4SS Lua mod that stretches every player and NPC into giant noodle people with 3x jump, 2x speed, and low gravity. Ships zero game assets and requires only standard UE4SS. Packaging now for our first public drop on NotAlaska Mods and Nexus Mods.</p>
+        <div class="card-links">
+          <a href="https://youtu.be/3a_4fxtXioo">Watch Gameplay Video</a>
+          <a href="mailto:notalaskaday@gmail.com?subject=Notify%20Me%3A%20Sandwich%20Simulator%20Mod">Request Drop Notification</a>
+        </div>
+      </div>
+    </section>
+
+    <h2>Custom Mod Catalog (8 Verified Builds)</h2>
+    <div class="filters" role="toolbar" aria-label="Filter mods">
+      <button class="filter-btn active" type="button" data-filter="all">All (8)</button>
+      <button class="filter-btn" type="button" data-filter="unity">Unity / BepInEx</button>
+      <button class="filter-btn" type="button" data-filter="unreal">Unreal / UE4SS</button>
+      <button class="filter-btn" type="button" data-filter="collab">Official Dev Collab</button>
+      <button class="filter-btn" type="button" data-filter="packaging">Packaging Soon</button>
+    </div>
+
+    <div class="grid" id="modGrid">
+      <article class="card" data-tags="unity collab">
+        <img class="card-thumb" src="media/arachnid-house-fire.jpg" alt="Arachnid house-deleting shotgun mod screenshot" loading="lazy">
+        <div class="card-body">
+          <div>
+            <span class="badge badge-collab">Official Steam Collab In Talks</span>
+            <span class="badge badge-engine">Unity / BepInEx</span>
+          </div>
+          <h3>Arachnid: House-Deleting Shotgun &amp; Spider Coachella</h3>
+          <p>Added jumping, Squidward suction-cup footsteps, raining men, neon Spider Coachella, and an incendiary shotgun that burned away Uncle Elias's house instead of the basement monster.</p>
+          <div class="card-links">
+            <a href="https://youtu.be/jJaV_j7UFfY">Watch Video</a>
+            <a href="arachnid-review.html">Read Review</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="unreal packaging">
+        <img class="card-thumb contain" src="media/notalaska-banana.png" alt="Sandwich Simulator Banana Heads mod icon" loading="lazy">
+        <div class="card-body">
+          <div>
+            <span class="badge">Release #1: Packaging for Nexus &amp; Direct</span>
+            <span class="badge badge-engine">Unreal / UE4SS</span>
+          </div>
+          <h3>Sandwich Simulator: Giant Noodle People &amp; Banana Heads</h3>
+          <p>Runtime UE4SS Lua mod that stretches every player and NPC into giant noodle people (6x legs, 3x jump, 2x speed, low gravity) using only runtime engine shapes and zero copyrighted assets.</p>
+          <div class="card-links">
+            <a href="https://youtu.be/3a_4fxtXioo">Watch Video</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="unity packaging">
+        <img class="card-thumb" src="media/frog-popeye.jpg" alt="Frog Is Crime Popeye Anchor Arms mod screenshot" loading="lazy">
+        <div class="card-body">
+          <div>
+            <span class="badge">Packaging Soon</span>
+            <span class="badge badge-engine">Unity</span>
+          </div>
+          <h3>Frog Is Crime: Popeye Anchor Arms &amp; Mega Punch</h3>
+          <p>Drinking beer turns the frog into a giant muscular Popeye with blue Anchor Arms, drops Olive Oil and Bruno into the street for a botched rescue, and ends in a screen-bleaching Mega Punch.</p>
+          <div class="card-links">
+            <a href="https://youtu.be/QQlWe53SORM">Watch Video</a>
+            <a href="frog-is-crime-review.html">Read Review</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="unity packaging">
+        <img class="card-thumb" src="media/pistolcat-ghosts.jpg" alt="Pistol Cat 20 lookmaxxing ghosts mod screenshot" loading="lazy">
+        <div class="card-body">
+          <div>
+            <span class="badge">Packaging Soon</span>
+            <span class="badge badge-engine">Unity / BepInEx</span>
+          </div>
+          <h3>Pistol Cat: 20 Lookmaxxing Ghosts &amp; 100x Fart Rockets</h3>
+          <p>Client-side co-op mod kit: 100x fart propulsion into orbit, a billion-dollar wallet overflow, companion Felonia, and 20 glowing white ghosts tossing Alaska across the map.</p>
+          <div class="card-links">
+            <a href="https://youtu.be/i4nfb1TvG3s">Watch Video</a>
+            <a href="pistol-cat-review.html">Read Review</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="unity packaging">
+        <img class="card-thumb" src="media/findbox-hamster-wall.gif" alt="Find the Box hamster horror conversion mod gif" loading="lazy">
+        <div class="card-body">
+          <div>
+            <span class="badge">Packaging Soon</span>
+            <span class="badge badge-engine">Unity</span>
+          </div>
+          <h3>Find the Box: Hostile Boxes &amp; Hamster Horror Conversion</h3>
+          <p>Turns a peaceful digging game upside down so hostile boxes hunt the player across the pit while the entire level floods with hamsters.</p>
+          <div class="card-links">
+            <a href="https://youtu.be/yxymmqtVNvI">Watch Video</a>
+            <a href="find-the-box-review.html">Read Review</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="unity packaging">
+        <img class="card-thumb" src="media/allrats2-fly.jpg" alt="All Rats on Deck Part 2 flying steamboat mod screenshot" loading="lazy">
+        <div class="card-body">
+          <div>
+            <span class="badge">Packaging Soon</span>
+            <span class="badge badge-engine">Unity</span>
+          </div>
+          <h3>All Rats on Deck Part 2: Flying Steamboat &amp; Frog Pirates</h3>
+          <p>Lifts a river steamboat straight into the sky until it collides with an invisible mountain, then calls in rival frog pirates flying their own airborne ship.</p>
+          <div class="card-links">
+            <a href="https://youtu.be/N6ethKAVs-w">Watch Video</a>
+            <a href="all-rats-on-deck-part-2-review.html">Read Review</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="unity packaging">
+        <img class="card-thumb" src="media/mycat-cat-army.jpg" alt="My Cat Scattered Games horse-sized cat army mod screenshot" loading="lazy">
+        <div class="card-body">
+          <div>
+            <span class="badge">Packaging Soon</span>
+            <span class="badge badge-engine">Unity</span>
+          </div>
+          <h3>My Cat Scattered Games: Horse-Sized Cat Army</h3>
+          <p>Infinite pockets, horse-sized cat steeds, giant cat shoppers tearing shelves apart when service is too slow, and 36,000 stacked games running at 4 frames per second.</p>
+          <div class="card-links">
+            <a href="https://youtu.be/fYaUs4FAZ20">Watch Video</a>
+            <a href="my-cat-scattered-games-review.html">Read Review</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="unity packaging">
+        <img class="card-thumb" src="media/crack-egg-skip.jpg" alt="CRACK modded speedrun and player cap patch screenshot" loading="lazy">
+        <div class="card-body">
+          <div>
+            <span class="badge">Packaging Soon</span>
+            <span class="badge badge-engine">Unity</span>
+          </div>
+          <h3>CRACK: Host 5-Player Cap Patch &amp; Modded Egg Speedrun</h3>
+          <p>Expanded host-only lobby cap patch and custom physics chaos built for group egg-cracking mayhem.</p>
+          <div class="card-links">
+            <a href="https://youtu.be/LRhAsHe_I0o">Watch Video</a>
+            <a href="crack-review.html">Read Review</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <section class="rules-strip" aria-label="How NotAlaska Mods Work">
+      <div class="rule-box">
+        <b>1. Clean Own-Code Runtime Mods</b>
+        <p>Public drops ship our own clean runtime scripts and plugins only. Zero copyrighted third-party movie rips and zero redistributed base game files.</p>
+      </div>
+      <div class="rule-box">
+        <b>2. Always Fair to Indie Devs</b>
+        <p>Every video and page clearly separates vanilla gameplay from Alaska's custom mods so players know what belongs to the real game and what I broke myself.</p>
+      </div>
+      <div class="rule-box">
+        <b>3. Hub + Marketplace Distribution</b>
+        <p>Clean public releases live right here on NotAlaska Mods and cross-post to Nexus Mods, Thunderstore, Steam Workshop, and itch.io where each game's players hang out.</p>
+      </div>
+    </section>
+
+    <footer>
+      <div>NotAlaska Games | Bad gameplay, insane mods.</div>
+      <div>
+        <a href="index.html">Reviews</a> &middot;
+        <a href="weird-indie-games.html">Weird Indie Hub</a> &middot;
+        <a href="break-my-game.html">Break My Game</a> &middot;
+        <a href="https://www.youtube.com/@NotAlaskaGames">YouTube</a> &middot;
+        <a href="https://discord.gg/GxPUpH9Mrn">Discord</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var btns = document.querySelectorAll('.filter-btn');
+      var cards = document.querySelectorAll('#modGrid .card');
+      btns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          btns.forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          var filter = btn.getAttribute('data-filter');
+          cards.forEach(function (card) {
+            var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+            if (filter === 'all' || tags.indexOf(filter) !== -1) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="favicon.jpg">
+  <title>Want Alaska to Break Your Game? | Indie Dev Submissions | NotAlaska Games</title>
+  <meta name="description" content="Submit your weird indie game, co-op horror game, or Steam demo to NotAlaska Games. Opt in for custom banana comedy mods, Official Alaska Mode Easter eggs, and Dev Verdict reactions.">
+  <link rel="canonical" href="https://notalaskagames.github.io/break-my-game.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://notalaskagames.github.io/break-my-game.html">
+  <meta property="og:site_name" content="NotAlaska Games">
+  <meta property="og:title" content="Want Alaska to Break Your Game? | NotAlaska Games">
+  <meta property="og:description" content="Submit your weird indie game or Q1 2027 demo to NotAlaska Games. Opt in for custom banana mods and official Alaska Easter eggs.">
+  <meta property="og:image" content="https://notalaskagames.github.io/media/arachnid-spider-coachella.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Want Alaska to Break Your Game?",
+    "url": "https://notalaskagames.github.io/break-my-game.html",
+    "description": "Indie game developer submission page for NotAlaska Games custom comedy mods, demo coverage, and Official Alaska Mode Easter egg collaborations.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "NotAlaska Games",
+      "url": "https://www.youtube.com/@NotAlaskaGames"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --crt-deep: #001259;
+      --crt-mid: #03249B;
+      --bg: #080d22;
+      --surface: #0f1738;
+      --surface-alt: #131e47;
+      --border: #253880;
+      --text: #eef3ff;
+      --muted: #b6c4ea;
+      --banana: #ffd23f;
+      --crimson: #e63946;
+      --ok: #38d39f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--text);
+      font: 17px/1.6 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background:
+        repeating-linear-gradient(
+          0deg,
+          rgba(255,255,255,0.025) 0px,
+          rgba(255,255,255,0.025) 1px,
+          transparent 1px,
+          transparent 4px
+        ),
+        radial-gradient(circle at top center, #0a258c 0%, var(--crt-deep) 45%, var(--bg) 100%);
+      min-height: 100vh;
+    }
+    a { color: var(--banana); }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 24px 18px 48px; }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); }
+    .brand img.logo { height: 42px; width: auto; display: block; }
+    .brand img.banana { height: 34px; width: auto; display: block; }
+    .nav { display: flex; flex-wrap: wrap; gap: 14px; font-size: 15px; }
+    .nav a { text-decoration: none; font-weight: 600; }
+    .nav a:hover { text-decoration: underline; }
+    .alert-banner {
+      margin-top: 20px;
+      padding: 14px 18px;
+      border-radius: 10px;
+      border: 1px solid var(--crimson);
+      background: linear-gradient(90deg, rgba(230,57,70,0.22), rgba(15,23,56,0.92));
+      font-size: 15.5px;
+    }
+    .alert-banner strong { color: var(--banana); }
+    .hero {
+      margin-top: 20px;
+      padding: 26px 24px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(3,36,155,0.55), rgba(8,13,34,0.94));
+      box-shadow: 0 12px 32px rgba(0,0,0,0.35);
+    }
+    .eyebrow {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--banana);
+      margin-bottom: 8px;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(27px, 4vw, 39px); line-height: 1.15; }
+    h2 { margin: 34px 0 12px; font-size: 24px; line-height: 1.25; }
+    p.lead { margin: 0; color: var(--muted); max-width: 760px; }
+    .collab-box {
+      margin-top: 24px;
+      padding: 22px;
+      border-radius: 12px;
+      border: 1px solid var(--banana);
+      background: linear-gradient(135deg, rgba(255,210,63,0.12), rgba(15,23,56,0.95));
+    }
+    .verdicts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    .stamp {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 6px;
+      font: 800 13px/1 monospace;
+      letter-spacing: 0.06em;
+      border: 2px solid;
+    }
+    .stamp-ok { color: var(--ok); border-color: var(--ok); background: rgba(56,211,159,0.12); }
+    .stamp-no { color: #ff6b78; border-color: #ff6b78; background: rgba(230,57,70,0.12); }
+    .stamp-add { color: var(--banana); border-color: var(--banana); background: rgba(255,210,63,0.14); }
+    .proof-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 14px;
+    }
+    .proof-card {
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      display: flex;
+      flex-direction: column;
+    }
+    .proof-card img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
+    .proof-card .pbody { padding: 14px; flex: 1; display: flex; flex-direction: column; }
+    .proof-card b { color: #fff; font-size: 16.5px; margin-bottom: 6px; }
+    .proof-card p { margin: 0 0 10px; font-size: 14.5px; color: var(--muted); flex: 1; }
+    .proof-card a { font-size: 14px; font-weight: 700; }
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 14px;
+    }
+    .panel {
+      padding: 18px 20px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+    .panel h3 { margin: 0 0 10px; font-size: 19px; color: var(--banana); }
+    .panel ul { margin: 0; padding-left: 20px; color: var(--muted); }
+    .panel li { margin-bottom: 8px; }
+    .builder {
+      margin-top: 26px;
+      padding: 24px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
+    .field.full { grid-column: 1 / -1; }
+    label { font-size: 14px; font-weight: 700; color: #dde6ff; }
+    input[type="text"], input[type="url"], select, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #070c1e;
+      color: var(--text);
+      font: 15px/1.45 system-ui, sans-serif;
+    }
+    textarea { min-height: 82px; resize: vertical; }
+    .checks { display: flex; flex-direction: column; gap: 10px; margin: 8px 0 16px; }
+    .check-item { display: flex; align-items: flex-start; gap: 10px; font-size: 15px; color: var(--text); cursor: pointer; }
+    .check-item input { margin-top: 4px; width: 17px; height: 17px; accent-color: var(--banana); }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+    .btn {
+      cursor: pointer;
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 8px;
+      font: 700 15px/1.2 system-ui, sans-serif;
+      text-decoration: none;
+      border: 1px solid transparent;
+    }
+    .btn-primary { background: var(--banana); color: #081028; }
+    .btn-secondary { background: rgba(255,255,255,0.08); color: var(--text); border-color: var(--border); }
+    .msg-error { color: #ff7c88; font-size: 14.5px; font-weight: 600; margin: 10px 0 0; display: none; }
+    .msg-ok { color: var(--ok); font-size: 14.5px; font-weight: 600; margin: 10px 0 0; display: none; }
+    .preview-wrap { margin-top: 18px; }
+    .preview-box {
+      margin: 8px 0 0;
+      padding: 14px;
+      border-radius: 8px;
+      border: 1px dashed var(--border);
+      background: #060a19;
+      color: #d6e2ff;
+      font: 13.5px/1.5 ui-monospace, SFMono-Regular, Consolas, monospace;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 14.5px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: space-between;
+    }
+    @media (max-width: 760px) {
+      .proof-grid, .two-col, .form-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <img class="logo" src="media/notalaska-logo.png" alt="NotAlaska Games">
+        <img class="banana" src="media/notalaska-banana.png" alt="NotAlaska Banana">
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="weird-indie-games.html">Weird Indie Hub</a>
+        <a href="mods.html">NotAlaska Mods</a>
+        <a href="break-my-game.html">Break My Game</a>
+        <a href="https://www.youtube.com/@NotAlaskaGames">YouTube</a>
+        <a href="https://store.steampowered.com/curator/46669152-NotAlaska-Games/">Steam Curator</a>
+      </nav>
+    </header>
+
+    <div class="alert-banner">
+      <strong>February 2027 Steam Next Fest Cancelled? Send Us Your Weird Demo.</strong>
+      If you built a Q1 2027 demo (including itch.io Festival, Demo Derby, or Discovery Days builds) and want real eyeballs plus chaotic gameplay clips, drop it below.
+    </div>
+
+    <section class="hero">
+      <div class="eyebrow">Indie Developer Submissions | Editorial &amp; Custom Mods</div>
+      <h1>Want Alaska to Break Your Game?</h1>
+      <p class="lead">I am Alaska (NotAlaska Games). I play weird indie games, indie horror, broken physics sandboxes, and 4-player co-op chaos badly on purpose, then build custom banana and comedy mods live. Every episode clearly separates your real base game from my custom mods so players see what you actually built and still laugh their heads off.</p>
+    </section>
+
+    <section class="collab-box">
+      <h2 style="margin-top: 0;">Official Alaska Mode &amp; Banana Easter Egg Collabs</h2>
+      <p style="margin: 0 0 10px; color: var(--text);">If I build a custom banana or comedy mod for your game and you love it, we are happy to hand over a clean mod package or concept so you can drop an optional <strong>Alaska Mode</strong> or <strong>Single Banana Easter Egg</strong> straight into your Steam or itch.io build. When it ships, we film a dedicated follow-up video and coordinate with your Steam News update.</p>
+      <p style="margin: 0; color: var(--muted);">Plus, every modded episode invites your <strong>Dev Verdict</strong>: drop a real reaction in the YouTube comments or via email and earn an official stamp on our channel:</p>
+      <div class="verdicts" aria-label="Dev Verdict stamps">
+        <span class="stamp stamp-ok">DEV VERDICT: APPROVED</span>
+        <span class="stamp stamp-no">DEV VERDICT: ABSOLUTELY NOT</span>
+        <span class="stamp stamp-add">DEV VERDICT: WE'RE ADDING THIS</span>
+      </div>
+    </section>
+
+    <h2>What Vanilla + Custom Mod Coverage Looks Like</h2>
+    <div class="proof-grid">
+      <article class="proof-card">
+        <img src="media/arachnid-spider-coachella.jpg" alt="Arachnid Spider Coachella custom mod" loading="lazy">
+        <div class="pbody">
+          <b>Arachnid (PSX Horror)</b>
+          <p>Started with Uncle Elias's spider house, escalated into Squidward footsteps, neon Spider Coachella, and a house-deleting shotgun.</p>
+          <a href="https://youtu.be/jJaV_j7UFfY">Watch Video</a> &middot; <a href="arachnid-review.html">Review</a>
+        </div>
+      </article>
+      <article class="proof-card">
+        <img src="media/frog-popeye.jpg" alt="Frog Is Crime Popeye Anchor Arms mod" loading="lazy">
+        <div class="pbody">
+          <b>Frog Is Crime (Sandbox)</b>
+          <p>35 vanilla car crashes first, then three live custom mods including Popeye Anchor Arms and a screen-bleaching Mega Punch.</p>
+          <a href="https://youtu.be/QQlWe53SORM">Watch Video</a> &middot; <a href="frog-is-crime-review.html">Review</a>
+        </div>
+      </article>
+      <article class="proof-card">
+        <img src="media/pistolcat-ghosts.jpg" alt="Pistol Cat custom client-side co-op mods" loading="lazy">
+        <div class="pbody">
+          <b>Pistol Cat (Co-Op Chaos)</b>
+          <p>Friend hosted vanilla co-op while Alaska injected 100x fart rockets into orbit and 20 glowing lookmaxxing ghosts client-side.</p>
+          <a href="https://youtu.be/i4nfb1TvG3s">Watch Video</a> &middot; <a href="pistol-cat-review.html">Review</a>
+        </div>
+      </article>
+    </div>
+
+    <div class="two-col">
+      <section class="panel">
+        <h3>Supported Engines</h3>
+        <ul>
+          <li><strong>Unity (Mono / BepInEx):</strong> Fastest live comedy modding and banana injection.</li>
+          <li><strong>Unreal Engine (UE4SS):</strong> Blueprint and runtime Lua chaos mods.</li>
+          <li><strong>GameMaker &amp; Custom Engines:</strong> Playable vanilla or experimental tweaks.</li>
+          <li><strong>No-Mod Vanilla Gems:</strong> If your game is already hilariously weird or 4-player chaotic out of the box, we still love it.</li>
+        </ul>
+      </section>
+      <section class="panel">
+        <h3>What Jumps You to Priority #1</h3>
+        <ul>
+          <li><strong>Open to Custom Mods / Easter Eggs:</strong> Tell us upfront if you want Alaska to build a banana or comedy mod (and maybe add it in-game if you love it).</li>
+          <li><strong>Support Fellow Indie Devs:</strong> Watch one recent NotAlaska video, drop a like, and leave a real comment so you see our mod style firsthand.</li>
+          <li><strong>Sweet Spot Genres:</strong> Weird indie games, co-op horror, broken physics sandboxes, or 1 to 4 player disasters.</li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="builder" id="submit">
+      <h2 style="margin-top: 0;">Build Your Dev Pitch (Zero Login Required)</h2>
+      <p style="margin: 0 0 18px; color: var(--muted);">Fill this out to generate a clean email to <a href="mailto:notalaskaday@gmail.com">notalaskaday@gmail.com</a> or copy a formatted pitch for <a href="https://discord.gg/GxPUpH9Mrn">Discord #send-us-your-game</a>. You can also send builds directly via <a href="https://store.steampowered.com/curator/46669152-NotAlaska-Games/">Steam Curator Connect</a> (no keys needed).</p>
+
+      <form id="pitchForm" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="gameName">Game Name *</label>
+            <input id="gameName" type="text" placeholder="e.g. Arachnid, Nutshot Simulator" required>
+          </div>
+          <div class="field">
+            <label for="gameUrl">Steam or itch.io URL *</label>
+            <input id="gameUrl" type="url" placeholder="https://store.steampowered.com/app/..." required>
+          </div>
+          <div class="field">
+            <label for="engine">Engine</label>
+            <select id="engine">
+              <option value="Unity">Unity</option>
+              <option value="Unreal Engine">Unreal Engine</option>
+              <option value="GameMaker">GameMaker</option>
+              <option value="Godot / Other">Godot / Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="players">Players</label>
+            <select id="players">
+              <option value="Solo">Solo</option>
+              <option value="2-4 Player Co-Op">2-4 Player Co-Op</option>
+              <option value="Solo + Co-Op">Solo + Co-Op</option>
+              <option value="5+ Party / Multiplayer">5+ Party / Multiplayer</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="neverFeature">What is one ridiculous feature you would NEVER put in your game? *</label>
+            <textarea id="neverFeature" placeholder="Example: A giant screaming banana that deletes the walls whenever you miss a jump." required></textarea>
+          </div>
+          <div class="field full">
+            <label for="extraNotes">Embargo date, demo status, or extra notes (optional)</label>
+            <input id="extraNotes" type="text" placeholder="e.g. Q1 2027 demo live now, no embargo, 4 Steam keys ready">
+          </div>
+        </div>
+
+        <div class="checks">
+          <label class="check-item">
+            <input id="optMod" type="checkbox" checked>
+            <span><strong>Priority Fast-Track:</strong> I am open to Alaska building a custom banana/comedy mod (and maybe adding it as an official Easter egg or Alaska Mode if I love it).</span>
+          </label>
+          <label class="check-item">
+            <input id="optSponsor" type="checkbox">
+            <span>This is a commercial or sponsored integration inquiry.</span>
+          </label>
+        </div>
+
+        <div class="btn-row">
+          <button class="btn btn-primary" type="button" id="emailBtn">Open Pre-Filled Email to notalaskaday@gmail.com</button>
+          <button class="btn btn-secondary" type="button" id="copyBtn">Copy Pitch for Discord #send-us-your-game</button>
+        </div>
+        <div class="msg-error" id="errBox" role="alert"></div>
+        <div class="msg-ok" id="okBox" role="status"></div>
+      </form>
+
+      <div class="preview-wrap">
+        <label for="pitchPreview">Live Pitch Preview</label>
+        <pre class="preview-box" id="pitchPreview"></pre>
+      </div>
+    </section>
+
+    <footer>
+      <div>NotAlaska Games | No guaranteed video or date, and fair warning: I will probably mod it.</div>
+      <div>
+        <a href="index.html">Reviews</a> &middot;
+        <a href="mods.html">NotAlaska Mods</a> &middot;
+        <a href="weird-indie-games.html">Weird Indie Hub</a> &middot;
+        <a href="https://store.steampowered.com/curator/46669152-NotAlaska-Games/">Steam Curator</a> &middot;
+        <a href="https://discord.gg/GxPUpH9Mrn">Discord</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var gameName = document.getElementById('gameName');
+      var gameUrl = document.getElementById('gameUrl');
+      var engine = document.getElementById('engine');
+      var players = document.getElementById('players');
+      var neverFeature = document.getElementById('neverFeature');
+      var extraNotes = document.getElementById('extraNotes');
+      var optMod = document.getElementById('optMod');
+      var optSponsor = document.getElementById('optSponsor');
+      var preview = document.getElementById('pitchPreview');
+      var errBox = document.getElementById('errBox');
+      var okBox = document.getElementById('okBox');
+
+      function buildPitch() {
+        var name = gameName.value.trim() || '[Your Game Name]';
+        var url = gameUrl.value.trim() || '[Steam or itch.io URL]';
+        var feat = neverFeature.value.trim() || '[One ridiculous feature you would never add]';
+        var notes = extraNotes.value.trim() || 'None';
+        var track = optSponsor.checked ? 'Commercial / Sponsored Inquiry' : 'Editorial / Custom Mod Submission';
+        var modOpt = optMod.checked ? 'YES (open to custom banana/comedy mod & possible Easter egg)' : 'Vanilla coverage preferred';
+        var subject = (optSponsor.checked ? '[Sponsored] ' : '[Break My Game] ') + name + ' (' + engine.value + ', ' + players.value + ')';
+        var body = [
+          'Hey Alaska,',
+          '',
+          'Game: ' + name,
+          'Link: ' + url,
+          'Engine: ' + engine.value + ' | Players: ' + players.value,
+          'Inquiry Type: ' + track,
+          'Custom Mod / Official Easter Egg: ' + modOpt,
+          'Feature I would NEVER add: ' + feat,
+          'Embargo / Notes: ' + notes,
+          '',
+          'Sent via notalaskagames.github.io/break-my-game.html'
+        ].join('\n');
+        return { subject: subject, body: body };
+      }
+
+      function renderPreview() {
+        var p = buildPitch();
+        preview.textContent = 'Subject: ' + p.subject + '\n\n' + p.body;
+      }
+
+      function validate() {
+        errBox.style.display = 'none';
+        okBox.style.display = 'none';
+        var missing = [];
+        if (!gameName.value.trim()) missing.push('Game Name');
+        if (!gameUrl.value.trim()) missing.push('Steam or itch.io URL');
+        if (!neverFeature.value.trim()) missing.push('the feature you would never add');
+        if (missing.length) {
+          errBox.textContent = 'Please fill in: ' + missing.join(', ') + '.';
+          errBox.style.display = 'block';
+          return false;
+        }
+        return true;
+      }
+
+      [gameName, gameUrl, engine, players, neverFeature, extraNotes, optMod, optSponsor].forEach(function (el) {
+        el.addEventListener('input', renderPreview);
+        el.addEventListener('change', renderPreview);
+      });
+      renderPreview();
+
+      document.getElementById('emailBtn').addEventListener('click', function () {
+        if (!validate()) return;
+        var p = buildPitch();
+        var href = 'mailto:notalaskaday@gmail.com?subject=' + encodeURIComponent(p.subject) + '&body=' + encodeURIComponent(p.body);
+        window.location.href = href;
+        okBox.textContent = 'Opening your email app with the pitch pre-filled for notalaskaday@gmail.com.';
+        okBox.style.display = 'block';
+      });
+
+      document.getElementById('copyBtn').addEventListener('click', function () {
+        if (!validate()) return;
+        var p = buildPitch();
+        var text = p.subject + '\n\n' + p.body;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            okBox.textContent = 'Copied! Paste it straight into Discord #send-us-your-game (do not post raw keys publicly).';
+            okBox.style.display = 'block';
+          }, function () {
+            fallbackCopy(text);
+          });
+        } else {
+          fallbackCopy(text);
+        }
+      });
+
+      function fallbackCopy(text) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          okBox.textContent = 'Copied via fallback! Paste straight into Discord #send-us-your-game.';
+          okBox.style.display = 'block';
+        } catch (e) {
+          errBox.textContent = 'Could not copy automatically. Select and copy the Live Pitch Preview box below.';
+          errBox.style.display = 'block';
+        }
+        document.body.removeChild(ta);
+      }
+    })();
+  </script>
+</body>
+</html>
