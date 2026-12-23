@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="favicon.jpg">
+  <title>NotAlaska Games | Creator Sponsorship &amp; Media Sheet</title>
+  <meta name="description" content="NotAlaska Games 1-page sponsorship rate card, live 90-day YouTube demographics, search rankings, and gameplay/modding style brief.">
+  <link rel="canonical" href="https://notalaskagames.github.io/sponsor.html">
+  <link rel="stylesheet" href="brand.css">
+  <style>
+    @page { size: letter portrait; margin: 0; }
+    main.sheet { max-width: 860px; padding: 14px 20px 18px; }
+    .hero-sheet {
+      display: flex; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 12px;
+      padding: 13px 16px; border-radius: 11px; border: 1px solid var(--border);
+      background: linear-gradient(135deg, rgba(3,36,155,0.72), rgba(8,13,34,0.96));
+    }
+    .hero-sheet h1 { font-size: 22px; margin: 0 0 3px; line-height: 1.15; }
+    .hero-sheet .sub { margin: 0; color: var(--banana); font-weight: 700; font-size: 13.5px; letter-spacing: 0.02em; }
+    .hero-contact { text-align: right; font-size: 12.5px; color: var(--muted); line-height: 1.4; white-space: nowrap; }
+    .hero-contact strong { color: #fff; font-size: 13.5px; }
+    .stats-row {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 9px; margin: 11px 0 9px;
+    }
+    .stat-card {
+      padding: 9px 10px; border-radius: 9px; border: 1px solid var(--border);
+      background: var(--surface); text-align: center;
+    }
+    .stat-num { display: block; font-size: 18px; font-weight: 800; color: var(--banana); line-height: 1.15; white-space: nowrap; }
+    .stat-lbl { display: block; font-size: 11.5px; color: var(--muted); margin-top: 3px; line-height: 1.25; }
+    .rank-bar {
+      display: flex; flex-wrap: wrap; gap: 7px; align-items: center; justify-content: center;
+      padding: 7px 10px; border-radius: 8px; background: rgba(255,210,63,0.10);
+      border: 1px solid rgba(255,210,63,0.35); font-size: 12.5px; color: var(--text); margin-bottom: 11px;
+    }
+    .rank-bar strong { color: var(--banana); }
+    .two-panel { display: grid; grid-template-columns: 1.22fr 0.98fr; gap: 11px; align-items: stretch; }
+    .box {
+      padding: 12px 14px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface);
+    }
+    .box h2 { margin: 0 0 7px; font-size: 15px; color: var(--banana); text-transform: uppercase; letter-spacing: 0.04em; }
+    .offer-card {
+      padding: 13px 14px; border-radius: 9px; border: 1px solid rgba(255,210,63,0.45);
+      background: rgba(255,210,63,0.08); margin-bottom: 10px;
+    }
+    .offer-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 8px; }
+    .offer-title { font-size: 16px; font-weight: 800; color: #fff; }
+    .offer-price { font-size: 24px; font-weight: 900; color: var(--banana); white-space: nowrap; }
+    .offer-checks { margin: 0; padding-left: 18px; font-size: 13px; color: var(--text); line-height: 1.5; }
+    .offer-checks li { margin-bottom: 4px; }
+    .addon-row {
+      display: flex; justify-content: space-between; align-items: baseline; gap: 10px;
+      padding: 8px 10px; border-radius: 7px; border: 1px solid rgba(37,56,128,0.75);
+      background: rgba(8,13,34,0.45); margin-bottom: 7px; font-size: 12.5px;
+    }
+    .addon-row strong { color: #fff; display: block; font-size: 13px; }
+    .addon-row span.ad-sub { color: var(--muted); font-size: 11.5px; display: block; margin-top: 1px; }
+    .addon-tag { font-weight: 800; color: var(--banana); white-space: nowrap; font-size: 13.5px; }
+    .addon-tag.free { color: var(--ok); }
+    .pill-note {
+      margin: 8px 0 0; padding: 7px 9px; border-radius: 7px; font-size: 11.5px; line-height: 1.35;
+      background: rgba(56,211,159,0.10); border: 1px solid rgba(56,211,159,0.35); color: var(--text);
+    }
+    .style-list { margin: 0; padding-left: 16px; font-size: 13px; color: var(--text); line-height: 1.48; }
+    .style-list li { margin-bottom: 8px; }
+    .style-list li:last-child { margin-bottom: 0; }
+    .style-list strong { color: var(--banana); }
+    .proof-strip {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; margin-top: 11px;
+    }
+    .proof-mini {
+      border-radius: 8px; overflow: hidden; border: 1px solid var(--border); background: var(--surface);
+    }
+    .proof-mini img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
+    .proof-mini div { padding: 6px 8px; font-size: 11.5px; color: var(--muted); line-height: 1.28; }
+    .proof-mini b { color: #fff; display: block; font-size: 12px; margin-bottom: 1px; }
+    .sheet-footer {
+      margin-top: 11px; padding-top: 8px; border-top: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px;
+      font-size: 11.5px; color: var(--muted);
+    }
+    @media print {
+      html, body {
+        -webkit-print-color-adjust: exact; print-color-adjust: exact;
+        background: radial-gradient(circle at top center, #0a258c 0%, #001259 45%, #080d22 100%) !important;
+        height: 11in; overflow: hidden;
+      }
+      .na-topbar { display: none; }
+      main.sheet { max-width: 100%; padding: 0.24in 0.36in 0.16in; }
+      table.rates td { padding: 5px 5px; }
+      .proof-strip { margin-top: 9px; }
+      .sheet-footer { margin-top: 8px; padding-top: 6px; }
+      a { text-decoration: none; }
+    }
+    @media (max-width: 720px) {
+      .hero-sheet { flex-wrap: wrap; }
+      .stats-row { grid-template-columns: repeat(2, 1fr); }
+      .two-panel, .proof-strip { grid-template-columns: 1fr; }
+      .hero-contact { text-align: left; }
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <header class="na-topbar">
+      <a class="na-brand" href="index.html">
+        <img class="na-logo" src="media/notalaska-logo.png" alt="NotAlaska Games">
+        <img class="na-banana" src="media/notalaska-banana.png" alt="NotAlaska Banana">
+      </a>
+      <nav class="na-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="weird-indie-games.html">Weird Indie Hub</a>
+        <a href="mods.html">NotAlaska Mods</a>
+        <a href="break-my-game.html">Break My Game</a>
+        <a href="https://www.youtube.com/@NotAlaskaGames">YouTube</a>
+      </nav>
+    </header>
+
+    <section class="hero-sheet">
+      <div style="display:flex;align-items:center;gap:12px;">
+        <img src="media/notalaska-logo.png" alt="NotAlaska Games" style="height:40px;width:auto;">
+        <img src="media/notalaska-banana.png" alt="NotAlaska Banana" style="height:34px;width:auto;">
+        <div>
+          <h1>NotAlaska Games | Partner Sheet</h1>
+          <p class="sub">Bad gameplay, insane mods. Co-op horror &amp; weird indie comedy.</p>
+        </div>
+      </div>
+      <div class="hero-contact">
+        <strong>notalaskaday@gmail.com</strong><br>
+        youtube.com/@NotAlaskaGames<br>
+        notalaskagames.github.io/mods.html
+      </div>
+    </section>
+
+    <section class="stats-row" aria-label="Channel snapshot">
+      <div class="stat-card">
+        <span class="stat-num">8,270</span>
+        <span class="stat-lbl">YouTube Subscribers</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">~51K / 28d</span>
+        <span class="stat-lbl">Recent Views (1.14M+ Total)</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">~71% Tier-1</span>
+        <span class="stat-lbl">51% US · 7.5% AU · 6.6% UK · 5.4% CA</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">89% Ages 18-44</span>
+        <span class="stat-lbl">50% 25-34 · 88% Male PC Gamers</span>
+      </div>
+    </section>
+
+    <div class="rank-bar">
+      <strong>YouTube Search Authority:</strong>
+      <span><strong>#5</strong> modded indie games</span> &middot;
+      <span><strong>#7</strong> weird indie games</span> &middot;
+      <span><strong>#9</strong> funny indie games</span> &middot;
+      <span><strong>#13</strong> broken indie games</span>
+    </div>
+
+    <div class="two-panel">
+      <section class="box">
+        <h2>Priority Slot Package (USD)</h2>
+        <div class="offer-card">
+          <div class="offer-head">
+            <span class="offer-title">Priority Launch Video</span>
+            <span class="offer-price">$300</span>
+          </div>
+          <ul class="offer-checks">
+            <li>Dedicated 15-25 min gameplay episode + custom thumbnail</li>
+            <li>Vertical YouTube Shorts + Instagram &amp; Facebook Reels</li>
+            <li>Multi-platform syndication (Discord, Bluesky, socials)</li>
+            <li>Steam Curator review, written hub page &amp; pinned store link</li>
+          </ul>
+        </div>
+
+        <div class="addon-row">
+          <div>
+            <strong>Optional Developer Interview Video</strong>
+            <span class="ad-sub">Separate bonus Q&amp;A video on the channel if your team wants one.</span>
+          </div>
+          <span class="addon-tag free">Included</span>
+        </div>
+
+        <div class="addon-row">
+          <div>
+            <strong>Optional Custom Mod / Easter Egg Package</strong>
+            <span class="ad-sub">Custom comedy mod on an approved PC build or official Easter egg collab.</span>
+          </div>
+          <span class="addon-tag">+$125</span>
+        </div>
+
+        <div class="pill-note">
+          One flat slot, everything included. Clear FTC disclosure &amp; genuine gameplay reactions on every sponsored video.
+        </div>
+      </section>
+
+      <section class="box">
+        <h2>How Alaska Plays (Heads-Up)</h2>
+        <ul class="style-list">
+          <li><strong>Chaotic Comedy Style:</strong> My crew and I play co-op horror and weird indie games (<em>R.E.P.O.</em>, <em>Lethal Company</em>, <em>Content Warning</em>) badly on purpose for laughs.</li>
+          <li><strong>Custom Comedy Mods:</strong> We are known for adding absurd custom mods (giant bananas, chaos spawns, visual gags) to PC indie games.</li>
+          <li><strong>Vanilla Always Shown First:</strong> Every mod is clearly labeled so viewers always see your real base game versus what I broke.</li>
+          <li><strong>Safe for Online Games:</strong> For online or cross-play titles, we stick 100% to vanilla unless your team explicitly approves a private PC test build.</li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="proof-strip" aria-label="Top channel highlights">
+      <div class="proof-mini">
+        <img src="media/thumb-lethalcompany.jpg" alt="Lethal Company co-op horror thumbnail">
+        <div><b>Lethal Company (19.6K+ Views)</b>Co-op horror extraction crew comedy + 18.1K viral Short.</div>
+      </div>
+      <div class="proof-mini">
+        <img src="media/thumb-howtofish.jpg" alt="How to Fish modded indie co-op thumbnail">
+        <div><b>How to Fish (12.2K+ Views)</b>Weird indie co-op + custom mods (10.4K viral Short).</div>
+      </div>
+      <div class="proof-mini">
+        <img src="media/thumb-crack.jpg" alt="CRACK co-op indie thumbnail">
+        <div><b>CRACK (9.1K+ Views)</b>Modded indie co-op series + 7.4K viral speedrun clip.</div>
+      </div>
+    </section>
+
+    <footer class="sheet-footer">
+      <span>NotAlaska Games &middot; Live YouTube Analytics snapshot (Dec 2026)</span>
+      <span>Contact: <a href="mailto:notalaskaday@gmail.com">notalaskaday@gmail.com</a> &middot; <a href="https://notalaskagames.github.io/mods.html">notalaskagames.github.io/mods.html</a></span>
+    </footer>
+  </main>
+</body>
+</html>
