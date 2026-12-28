@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "articles": [
+    {
+      "slug": "indie-news-2026-12-28-steam-winter-sale-indie-devs.html",
+      "date_published": "2026-12-28T11:20:00-08:00",
+      "rss_date": "Mon, 28 Dec 2026 11:20:00 -0800",
+      "date_label": "December 28, 2026",
+      "headline": "Steam Winter Sale 2026 Final Week: Why Small Indie Devs Need More Than Front-Page Luck",
+      "short_title": "Steam Winter Sale 2026 Final Week & Supporting Small Indie Devs",
+      "description": "Steam Winter Sale 2026 runs through January 4 and Steam Awards voting closes January 2. Here is why wishlists, demos, and honest reviews matter most for solo and small indie teams right now.",
+      "keywords": "Steam Winter Sale 2026, Steam Awards 2026, indie games news, support indie devs, weird indie games, NotAlaska Games",
+      "hero_image": "media/machine-party-arena.jpg",
+      "hero_alt": "Four-player indie minigame arena in Machine Party by Mike Klubnika and GDeavid",
+      "hero_caption": "Small teams keep shipping the weirdest ideas on Steam, like four-player industrial chaos in Machine Party.",
+      "source_note": "Verified live on store.steampowered.com and store.steampowered.com/steamawards/2026 (Dec 28, 2026): Steam Winter Sale 2026 runs Dec 17, 2026 through Jan 4, 2027 (10 AM PT), and 2026 Steam Awards voting closes Jan 2, 2027 (10 AM PT).",
+      "paragraphs": [
+        "The Steam Winter Sale 2026 is officially in its final stretch, running through January 4, 2027 at 10 AM PT. Right alongside it, voting for The 2026 Steam Awards stays open until January 2, 2027 at 10 AM PT. A handful of huge indie-rooted breakouts like Slay the Spire 2, Palworld, Valheim, and Project Zomboid fought their way onto this year's finalist ballots, which is great to see.",
+        "Still, open the Steam front page during the last week of December and most of the screen belongs to massive AAA catalogs and decade-old franchise bundles. Solo developers and two-person indie teams do not have giant holiday ad budgets to push past that wall, even when their games are way funnier and more original than half the headliners.",
+        "Here is my blunt take after spending the whole year playing, reviewing, and modding small Steam releases: big studios will survive January no matter what you buy this week, while small indie devs live or die on post-sale momentum. Once the Winter Sale banner comes down on January 4, Steam keeps surfacing small games that picked up real wishlists, demo downloads, and honest player reviews.",
+        "If you want to back indie devs before the sale wraps up, three tiny habits beat everything else. First, click past page one and wishlist weird games you cannot buy today, because wishlists directly tell Steam who to notify on launch and update days. Second, try free demos from tiny teams and tell your friend group Discord when one clicks. Third, leave an honest two-sentence Steam review after you play, since early review counts unlock huge store visibility for micro-studios.",
+        "Small teams are still the ones taking real creative swings. Over the last few weeks alone we played unmodded four-player minigame traps in Machine Party (Mike Klubnika and GDeavid), slapstick ragdoll sandboxes in Nutshot Simulator (Daniel X Moore), PSX spider horror in Arachnid (Dead Space Studios), and chaotic 2D street jobs in FROG IS CRIME (ANTENNA GAMES). Every single one has more personality than a safe corporate sequel.",
+        "Cast your Steam Awards votes before January 2, grab one weird indie game you have never heard of before January 4, and leave a review for a small dev whose work made you laugh this year."
+      ],
+      "related_links": [
+        {
+          "href": "machine-party-review.html",
+          "label": "Machine Party Review (Mike Klubnika & GDeavid)"
+        },
+        {
+          "href": "nutshot-simulator-review.html",
+          "label": "Nutshot Simulator Review (Daniel X Moore)"
+        },
+        {
+          "href": "arachnid-review.html",
+          "label": "Arachnid Review (Dead Space Studios)"
+        },
+        {
+          "href": "frog-is-crime-review.html",
+          "label": "FROG IS CRIME Review (ANTENNA GAMES)"
+        },
+        {
+          "href": "break-my-game.html",
+          "label": "Indie Devs: Submit Your Game to NotAlaska Games"
+        }
+      ]
+    }
+  ]
+}
