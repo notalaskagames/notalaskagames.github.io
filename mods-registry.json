@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "manager": {
+    "version": "0.1.0",
+    "download_url": "https://github.com/notalaskagames/notalaskagames.github.io/releases/download/mods-v1/notalaska-mod-manager.exe",
+    "protocol": "notalaskamods"
+  },
+  "loaders": [
+    {
+      "id": "ue4ss",
+      "version": "3.0.1",
+      "download_url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v3.0.1/UE4SS_v3.0.1.zip",
+      "sha256": null
+    },
+    {
+      "id": "bepinex5",
+      "version": "5.4.23.2",
+      "download_url": "https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.2/BepInEx_win_x64_5.4.23.2.zip",
+      "sha256": null
+    }
+  ],
+  "mods": [
+    {
+      "id": "arachnid-shotgun",
+      "name": "Arachnid: House-Deleting Shotgun & Spider Coachella",
+      "game": "Arachnid",
+      "steam_app_id": 4993730,
+      "steam_folder_name": "Arachnid",
+      "engine": "godot-pck",
+      "version": "1.0.0",
+      "status": "live",
+      "multiplayer_scope": "singleplayer",
+      "ai_assisted": true,
+      "summary": "Native Godot mod (no external loader needed): jumping, Squidward suction-cup footsteps, raining men, neon Spider Coachella, and an incendiary shotgun that burns away Uncle Elias's house.",
+      "youtube_url": "https://youtu.be/jJaV_j7UFfY",
+      "review_url": "arachnid-review.html",
+      "thumbnail_url": "media/arachnid-house-fire.jpg",
+      "download_url": "https://github.com/notalaskagames/notalaskagames.github.io/releases/download/mods-v1/arachnid-shotgun-1.0.0.zip",
+      "sha256": "c2c006aca4d437fb9a1f1e1a9c36163bfc4aa8cf1f95191282b18a234129ea23",
+      "loader_id": null,
+      "install_subdir": "",
+      "ue4ss_mod_name": null,
+      "files_hint": [
+        "README.txt",
+        "mods/dance.gd",
+        "mods/gun.gd",
+        "mods/loader.gd",
+        "mods/modlist.json",
+        "mods/moves.gd",
+        "mods/rainingmen.mp3",
+        "mods/rainmen.gd",
+        "mods/squidward.mp3",
+        "mods/stamina.gd",
+        "mods/steps.gd",
+        "override.cfg"
+      ]
+    },
+    {
+      "id": "sandwich-banana-heads",
+      "name": "Sandwich Simulator: Giant Noodle People & Banana Heads",
+      "game": "Sandwich Simulator",
+      "steam_app_id": 3445340,
+      "steam_folder_name": "Sandwich Simulator",
+      "engine": "unreal-ue4ss",
+      "version": "1.0.0",
+      "status": "packaging",
+      "multiplayer_scope": "all-players",
+      "ai_assisted": true,
+      "summary": "Runtime UE4SS Lua mod that stretches every player and NPC into giant noodle people (6x legs, 3x jump, 2x speed, low gravity) using only runtime engine shapes and zero copyrighted assets.",
+      "youtube_url": "https://youtu.be/3a_4fxtXioo",
+      "review_url": null,
+      "thumbnail_url": "media/notalaska-banana.png",
+      "download_url": null,
+      "sha256": null,
+      "loader_id": "ue4ss",
+      "install_subdir": "SandwichSimulator/Binaries/Win64",
+      "ue4ss_mod_name": "BananaHeads",
+      "files_hint": [
+        "Scripts/main.lua"
+      ]
+    },
+    {
+      "id": "frog-anchor-arms",
+      "name": "Frog Is Crime: Popeye Anchor Arms & Mega Punch",
+      "game": "Frog Is Crime",
+      "steam_app_id": 5224030,
+      "steam_folder_name": "Frog Is Crime",
+      "engine": "unity-bepinex",
+      "version": "1.0.0",
+      "status": "packaging",
+      "multiplayer_scope": "singleplayer",
+      "ai_assisted": true,
+      "summary": "Drinking beer turns the frog into a giant muscular Popeye with blue Anchor Arms, drops Olive Oil and Bruno into the street for a botched rescue, and ends in a screen-bleaching Mega Punch.",
+      "youtube_url": "https://youtu.be/QQlWe53SORM",
+      "review_url": "frog-is-crime-review.html",
+      "thumbnail_url": "media/frog-popeye.jpg",
+      "download_url": null,
+      "sha256": null,
+      "loader_id": "bepinex5",
+      "install_subdir": "",
+      "ue4ss_mod_name": null,
+      "files_hint": [
+        "*.dll"
+      ]
+    },
+    {
+      "id": "pistol-cat-ghosts",
+      "name": "Pistol Cat: 20 Lookmaxxing Ghosts & 100x Fart Rockets",
+      "game": "Pistol Cat",
+      "steam_app_id": 4701810,
+      "steam_folder_name": "Pistol Cat",
+      "engine": "unity-bepinex",
+      "version": "1.0.0",
+      "status": "packaging",
+      "multiplayer_scope": "all-players",
+      "ai_assisted": true,
+      "summary": "Client-side co-op mod kit: 100x fart propulsion into orbit, a billion-dollar wallet overflow, companion Felonia, and 20 glowing white ghosts tossing Alaska across the map.",
+      "youtube_url": "https://youtu.be/i4nfb1TvG3s",
+      "review_url": "pistol-cat-review.html",
+      "thumbnail_url": "media/pistolcat-ghosts.jpg",
+      "download_url": null,
+      "sha256": null,
+      "loader_id": "bepinex5",
+      "install_subdir": "",
+      "ue4ss_mod_name": null,
+      "files_hint": [
+        "*.dll"
+      ]
+    },
+    {
+      "id": "find-box-hamsters",
+      "name": "Find the Box: Hostile Boxes & Hamster Horror Conversion",
+      "game": "Find the Box",
+      "steam_app_id": 5208780,
+      "steam_folder_name": "Find the Box",
+      "engine": "unity-bepinex",
+      "version": "1.0.0",
+      "status": "packaging",
+      "multiplayer_scope": "singleplayer",
+      "ai_assisted": true,
+      "summary": "Turns a peaceful digging game upside down so hostile boxes hunt the player across the pit while the entire level floods with hamsters.",
+      "youtube_url": "https://youtu.be/yxymmqtVNvI",
+      "review_url": "find-the-box-review.html",
+      "thumbnail_url": "media/findbox-hamster-wall.gif",
+      "download_url": null,
+      "sha256": null,
+      "loader_id": "bepinex5",
+      "install_subdir": "",
+      "ue4ss_mod_name": null,
+      "files_hint": [
+        "*.dll"
+      ]
+    },
+    {
+      "id": "rats-flying-steamboat",
+      "name": "All Rats on Deck Part 2: Flying Steamboat & Frog Pirates",
+      "game": "All Rats on Deck",
+      "steam_app_id": 4536480,
+      "steam_folder_name": "All Rats on Deck",
+      "engine": "unity-bepinex",
+      "version": "1.0.0",
+      "status": "packaging",
+      "multiplayer_scope": "all-players",
+      "ai_assisted": true,
+      "summary": "Lifts a river steamboat straight into the sky until it collides with an invisible mountain, then calls in rival frog pirates flying their own airborne ship.",
+      "youtube_url": "https://youtu.be/N6ethKAVs-w",
+      "review_url": "all-rats-on-deck-part-2-review.html",
+      "thumbnail_url": "media/allrats2-fly.jpg",
+      "download_url": null,
+      "sha256": null,
+      "loader_id": "bepinex5",
+      "install_subdir": "",
+      "ue4ss_mod_name": null,
+      "files_hint": [
+        "*.dll"
+      ]
+    },
+    {
+      "id": "cat-army",
+      "name": "My Cat Scattered Games: Horse-Sized Cat Army",
+      "game": "My Cat Scattered Games",
+      "steam_app_id": 4949400,
+      "steam_folder_name": "My Cat Scattered Games",
+      "engine": "unity-bepinex",
+      "version": "1.0.0",
+      "status": "packaging",
+      "multiplayer_scope": "singleplayer",
+      "ai_assisted": true,
+      "summary": "Infinite pockets, horse-sized cat steeds, giant cat shoppers tearing shelves apart when service is too slow, and 36,000 stacked games running at 4 frames per second.",
+      "youtube_url": "https://youtu.be/fYaUs4FAZ20",
+      "review_url": "my-cat-scattered-games-review.html",
+      "thumbnail_url": "media/mycat-cat-army.jpg",
+      "download_url": null,
+      "sha256": null,
+      "loader_id": "bepinex5",
+      "install_subdir": "",
+      "ue4ss_mod_name": null,
+      "files_hint": [
+        "*.dll"
+      ]
+    },
+    {
+      "id": "crack-five-player",
+      "name": "CRACK: Host 5-Player Cap Patch & Modded Egg Speedrun",
+      "game": "CRACK",
+      "steam_app_id": 4312190,
+      "steam_folder_name": "CRACK",
+      "engine": "unity-bepinex",
+      "version": "1.0.0",
+      "status": "packaging",
+      "multiplayer_scope": "host-only",
+      "ai_assisted": true,
+      "summary": "Expanded host-only lobby cap patch and custom physics chaos built for group egg-cracking mayhem.",
+      "youtube_url": "https://youtu.be/LRhAsHe_I0o",
+      "review_url": "crack-review.html",
+      "thumbnail_url": "media/crack-egg-skip.jpg",
+      "download_url": null,
+      "sha256": null,
+      "loader_id": "bepinex5",
+      "install_subdir": "",
+      "ue4ss_mod_name": null,
+      "files_hint": [
+        "*.dll"
+      ]
+    }
+  ]
+}

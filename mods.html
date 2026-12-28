@@ -232,6 +232,26 @@
       .grid { grid-template-columns: 1fr; }
       .rules-strip { grid-template-columns: 1fr; }
     }
+    .manager { margin-top:22px; padding:20px; border-radius:12px; border:1px solid #536ee2; background:linear-gradient(112deg,#03249B,#080d22); }
+    .manager h2 { margin:0 0 8px; }
+    .manager p { margin:0 0 14px; color:var(--muted); font-size:15px; }
+    .manager summary { cursor:pointer; color:var(--banana); font-weight:700; margin-top:12px; }
+    #search, #code { width:100%; padding:12px; font:inherit; background:var(--bg); border:1px solid #526abb; border-radius:8px; color:white; }
+    .controls { margin-top:16px; border-top:1px solid var(--border); padding-top:14px; font-size:14px; }
+    .controls .btn { width:100%; text-align:center; margin:4px 0 10px; }
+    .controls label { cursor:pointer; font-weight:600; }
+    .controls input { accent-color:var(--banana); vertical-align:middle; width:17px; height:17px; }
+    .controls .manual { float:right; }
+    .controls .manual:not([href]) { color:var(--muted); }
+    .controls [aria-disabled=true] { cursor:not-allowed; color:#b6c4ea; background:#233365; }
+    .crew { position:sticky; bottom:10px; z-index:4; padding:14px; background:#081232fa; border:1px solid var(--banana); border-radius:12px; box-shadow:0 8px 40px #0009; }
+    .crew:not([hidden]) { display:flex; flex-wrap:wrap; align-items:center; gap:10px; }
+    .crew b { flex:1; min-width:150px; }
+    .crew button { cursor:pointer; }
+    .crew small { width:100%; color:var(--muted); }
+    .crew .btn { padding:9px 12px; }
+    :focus-visible { outline:3px solid var(--ok); outline-offset:2px; }
+    @media(max-width:520px){.crew { gap:6px; bottom:0; } .crew .btn {font-size:13px; padding:7px;} .controls .manual {float:none;display:block;} }
   </style>
 </head>
 <body>
@@ -264,51 +284,87 @@
         <a class="btn btn-secondary" href="mailto:notalaskaday@gmail.com?subject=NotAlaska%20Mods%20Drop%20Notify&amp;body=Hey%20Alaska%2C%20please%20notify%20me%20when%20the%20first%20NotAlaska%20Mods%20downloads%20drop!">Get Notified on New Mod Drops</a>
         <a class="btn btn-secondary" href="https://notalaskagames.itch.io/">itch.io Creator Page</a>
       </div>
+      <div class="manager">
+        <h2>NotAlaska Mod Manager (Windows)</h2>
+        <p>Auto-detects your Steam games, swaps between Modded and Vanilla runs in 1 click, and shares Crew Modpack Codes with your friends. Every mod also includes a plain Manual ZIP download.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" id="managerDownload" href="https://github.com/notalaskagames/notalaskagames.github.io/releases/download/mods-v1/notalaska-mod-manager.exe">Download Mod Manager</a>
+          <a class="btn btn-secondary" href="https://github.com/notalaskagames">Inspect Source &amp; Releases on GitHub</a>
+        </div>
+        <details><summary>How 1-Click Install Works</summary>
+          <ol>
+            <li>Install the Windows manager once. Let it find Steam or pick your game folder.</li>
+            <li>Close the game. Choose a live mod and select Install with Mod Manager. Confirm the browser prompt and review the exact file list inside the app before installing.</li>
+            <li>Use Launch Modded for a modded session. Launch Vanilla disables managed mods. Restore removes every tracked file and restores any backups.</li>
+            <li>Check Add to Crew Pack on any card to share a code. Unreleased builds can be previewed while downloads are pending.</li>
+          </ol>
+        </details>
+        <details><summary>Security &amp; Anti-Malware Guarantees (Why You Can Trust This)</summary>
+          <ul>
+            <li><b>100% Open Source + GitHub Actions Builds:</b> Compiled automatically on public GitHub runners with Sigstore Build Provenance Attestations (<code>gh attestation verify</code>), never built on a hidden PC.</li>
+            <li><b>SHA-256 Checked + VirusTotal Scanned:</b> Every installer and mod ZIP ships with a verified SHA-256 checksum (checked automatically before extraction) and a public VirusTotal scan report.</li>
+            <li><b>No Admin Rights &amp; 1-Click Vanilla Restore:</b> Runs as a standard user with zero background updaters or system-folder edits; tracks every file in <code>.notalaska-installed.json</code> for clean uninstall.</li>
+            <li><b>Manual ZIP Always Available:</b> Prefer not to run any installer? Grab the Manual ZIP next to any mod and read every plain-text <code>.gd</code> or <code>.lua</code> script yourself first.</li>
+          </ul>
+        </details>
+      </div>
     </section>
 
-    <section class="featured" aria-label="Upcoming Release #1">
-      <div class="featured-art">
-        <img src="media/notalaska-banana.png" alt="Sandwich Simulator Giant Noodle People and Banana Heads mod">
+    <section class="featured" aria-label="Release #1: Arachnid">
+      <div class="featured-art" style="padding:0; overflow:hidden;">
+        <img src="media/arachnid-house-fire.jpg" alt="Arachnid house-deleting shotgun and Spider Coachella mod" style="max-height:none; width:100%; height:100%; object-fit:cover;">
       </div>
       <div>
-        <span class="badge">Release #1: Packaging for Nexus &amp; Direct</span>
-        <span class="badge badge-engine">Unreal / UE4SS</span>
-        <h2 style="margin: 6px 0 8px;">Sandwich Simulator: Giant Noodle People &amp; Banana Heads</h2>
-        <p style="margin: 0 0 12px; color: var(--muted);">Clean, own-code UE4SS Lua mod that stretches every player and NPC into giant noodle people with 3x jump, 2x speed, and low gravity. Ships zero game assets and requires only standard UE4SS. Packaging now for our first public drop on NotAlaska Mods and Nexus Mods.</p>
+        <span class="badge badge-collab">Release #1: LIVE &amp; Ready to Install</span>
+        <span class="badge badge-engine">Godot / Native Override</span>
+        <span class="badge badge-engine">Zero External Loader Needed</span>
+        <h2 style="margin: 6px 0 8px;">Arachnid: House-Deleting Shotgun &amp; Spider Coachella</h2>
+        <p style="margin: 0 0 12px; color: var(--muted);">Native Godot mod (no BepInEx or UE4SS required): adds jumping, Squidward suction-cup footsteps, raining men, neon Spider Coachella, and an incendiary shotgun that burns away Uncle Elias's house. Clean static loader with zero network calls.</p>
         <div class="card-links">
-          <a href="https://youtu.be/3a_4fxtXioo">Watch Gameplay Video</a>
-          <a href="mailto:notalaskaday@gmail.com?subject=Notify%20Me%3A%20Sandwich%20Simulator%20Mod">Request Drop Notification</a>
+          <a href="https://youtu.be/jJaV_j7UFfY">Watch Gameplay Video</a>
+          <a href="arachnid-review.html">Read Review</a>
         </div>
       </div>
     </section>
 
     <h2>Custom Mod Catalog (8 Verified Builds)</h2>
+    <input type="search" id="search" aria-label="Search mods" placeholder="Search mods, games and effects">
     <div class="filters" role="toolbar" aria-label="Filter mods">
       <button class="filter-btn active" type="button" data-filter="all">All (8)</button>
+      <button class="filter-btn" type="button" data-filter="live">Ready to Install</button>
+      <button class="filter-btn" type="button" data-filter="godot">Godot</button>
       <button class="filter-btn" type="button" data-filter="unity">Unity / BepInEx</button>
       <button class="filter-btn" type="button" data-filter="unreal">Unreal / UE4SS</button>
       <button class="filter-btn" type="button" data-filter="collab">Official Dev Collab</button>
       <button class="filter-btn" type="button" data-filter="packaging">Packaging Soon</button>
     </div>
 
+    <p id="noResults" hidden>No matches. Try another search or filter.</p>
     <div class="grid" id="modGrid">
-      <article class="card" data-tags="unity collab">
+      <article class="card" data-id="arachnid-shotgun" data-version="1.0.0" data-status="live" data-tags="godot live collab">
         <img class="card-thumb" src="media/arachnid-house-fire.jpg" alt="Arachnid house-deleting shotgun mod screenshot" loading="lazy">
         <div class="card-body">
           <div>
-            <span class="badge badge-collab">Official Steam Collab In Talks</span>
-            <span class="badge badge-engine">Unity / BepInEx</span>
+            <span class="badge badge-collab">Ready to Install</span>
+            <span class="badge badge-engine">Godot / Native Override</span>
           </div>
           <h3>Arachnid: House-Deleting Shotgun &amp; Spider Coachella</h3>
-          <p>Added jumping, Squidward suction-cup footsteps, raining men, neon Spider Coachella, and an incendiary shotgun that burned away Uncle Elias's house instead of the basement monster.</p>
+          <p>Native Godot mod (no external loader needed): jumping, Squidward suction-cup footsteps, raining men, neon Spider Coachella, and an incendiary shotgun that burned away Uncle Elias's house instead of the basement monster.</p>
           <div class="card-links">
             <a href="https://youtu.be/jJaV_j7UFfY">Watch Video</a>
             <a href="arachnid-review.html">Read Review</a>
           </div>
+          <div class="controls">
+            <span class="badge badge-engine scope">Singleplayer</span>
+            <span class="badge badge-engine ai">AI Assisted</span>
+            <a class="btn btn-primary install" href="notalaskamods://install/arachnid-shotgun" title="Install v1.0.0" data-link="notalaskamods://install/arachnid-shotgun">Install with Mod Manager</a>
+            <label><input type="checkbox" value="arachnid-shotgun"> Add to Crew Pack</label>
+            <a class="manual" href="https://github.com/notalaskagames/notalaskagames.github.io/releases/download/mods-v1/arachnid-shotgun-1.0.0.zip" title="Download ZIP (SHA-256 verified)">Manual ZIP</a>
+          </div>
         </div>
       </article>
 
-      <article class="card" data-tags="unreal packaging">
+      <article class="card" data-id="sandwich-banana-heads" data-version="1.0.0" data-status="packaging" data-tags="unreal packaging">
         <img class="card-thumb contain" src="media/notalaska-banana.png" alt="Sandwich Simulator Banana Heads mod icon" loading="lazy">
         <div class="card-body">
           <div>
@@ -320,10 +376,17 @@
           <div class="card-links">
             <a href="https://youtu.be/3a_4fxtXioo">Watch Video</a>
           </div>
+          <div class="controls">
+            <span class="badge badge-engine scope">All Friends</span>
+            <span class="badge badge-engine ai">AI Assisted</span>
+            <a class="btn btn-primary install" aria-disabled="true" title="Packaging Soon" data-link="notalaskamods://install/sandwich-banana-heads">Install with Mod Manager</a>
+            <label><input type="checkbox" value="sandwich-banana-heads"> Add to Crew Pack</label>
+            <a class="manual" title="Packaging Soon">Manual ZIP</a>
+          </div>
         </div>
       </article>
 
-      <article class="card" data-tags="unity packaging">
+      <article class="card" data-id="frog-anchor-arms" data-version="1.0.0" data-status="packaging" data-tags="unity packaging">
         <img class="card-thumb" src="media/frog-popeye.jpg" alt="Frog Is Crime Popeye Anchor Arms mod screenshot" loading="lazy">
         <div class="card-body">
           <div>
@@ -336,10 +399,17 @@
             <a href="https://youtu.be/QQlWe53SORM">Watch Video</a>
             <a href="frog-is-crime-review.html">Read Review</a>
           </div>
+          <div class="controls">
+            <span class="badge badge-engine scope">Singleplayer</span>
+            <span class="badge badge-engine ai">AI Assisted</span>
+            <a class="btn btn-primary install" aria-disabled="true" title="Packaging Soon" data-link="notalaskamods://install/frog-anchor-arms">Install with Mod Manager</a>
+            <label><input type="checkbox" value="frog-anchor-arms"> Add to Crew Pack</label>
+            <a class="manual" title="Packaging Soon">Manual ZIP</a>
+          </div>
         </div>
       </article>
 
-      <article class="card" data-tags="unity packaging">
+      <article class="card" data-id="pistol-cat-ghosts" data-version="1.0.0" data-status="packaging" data-tags="unity packaging">
         <img class="card-thumb" src="media/pistolcat-ghosts.jpg" alt="Pistol Cat 20 lookmaxxing ghosts mod screenshot" loading="lazy">
         <div class="card-body">
           <div>
@@ -352,10 +422,17 @@
             <a href="https://youtu.be/i4nfb1TvG3s">Watch Video</a>
             <a href="pistol-cat-review.html">Read Review</a>
           </div>
+          <div class="controls">
+            <span class="badge badge-engine scope">All Friends</span>
+            <span class="badge badge-engine ai">AI Assisted</span>
+            <a class="btn btn-primary install" aria-disabled="true" title="Packaging Soon" data-link="notalaskamods://install/pistol-cat-ghosts">Install with Mod Manager</a>
+            <label><input type="checkbox" value="pistol-cat-ghosts"> Add to Crew Pack</label>
+            <a class="manual" title="Packaging Soon">Manual ZIP</a>
+          </div>
         </div>
       </article>
 
-      <article class="card" data-tags="unity packaging">
+      <article class="card" data-id="find-box-hamsters" data-version="1.0.0" data-status="packaging" data-tags="unity packaging">
         <img class="card-thumb" src="media/findbox-hamster-wall.gif" alt="Find the Box hamster horror conversion mod gif" loading="lazy">
         <div class="card-body">
           <div>
@@ -368,10 +445,17 @@
             <a href="https://youtu.be/yxymmqtVNvI">Watch Video</a>
             <a href="find-the-box-review.html">Read Review</a>
           </div>
+          <div class="controls">
+            <span class="badge badge-engine scope">Singleplayer</span>
+            <span class="badge badge-engine ai">AI Assisted</span>
+            <a class="btn btn-primary install" aria-disabled="true" title="Packaging Soon" data-link="notalaskamods://install/find-box-hamsters">Install with Mod Manager</a>
+            <label><input type="checkbox" value="find-box-hamsters"> Add to Crew Pack</label>
+            <a class="manual" title="Packaging Soon">Manual ZIP</a>
+          </div>
         </div>
       </article>
 
-      <article class="card" data-tags="unity packaging">
+      <article class="card" data-id="rats-flying-steamboat" data-version="1.0.0" data-status="packaging" data-tags="unity packaging">
         <img class="card-thumb" src="media/allrats2-fly.jpg" alt="All Rats on Deck Part 2 flying steamboat mod screenshot" loading="lazy">
         <div class="card-body">
           <div>
@@ -384,10 +468,17 @@
             <a href="https://youtu.be/N6ethKAVs-w">Watch Video</a>
             <a href="all-rats-on-deck-part-2-review.html">Read Review</a>
           </div>
+          <div class="controls">
+            <span class="badge badge-engine scope">All Friends</span>
+            <span class="badge badge-engine ai">AI Assisted</span>
+            <a class="btn btn-primary install" aria-disabled="true" title="Packaging Soon" data-link="notalaskamods://install/rats-flying-steamboat">Install with Mod Manager</a>
+            <label><input type="checkbox" value="rats-flying-steamboat"> Add to Crew Pack</label>
+            <a class="manual" title="Packaging Soon">Manual ZIP</a>
+          </div>
         </div>
       </article>
 
-      <article class="card" data-tags="unity packaging">
+      <article class="card" data-id="cat-army" data-version="1.0.0" data-status="packaging" data-tags="unity packaging">
         <img class="card-thumb" src="media/mycat-cat-army.jpg" alt="My Cat Scattered Games horse-sized cat army mod screenshot" loading="lazy">
         <div class="card-body">
           <div>
@@ -400,10 +491,17 @@
             <a href="https://youtu.be/fYaUs4FAZ20">Watch Video</a>
             <a href="my-cat-scattered-games-review.html">Read Review</a>
           </div>
+          <div class="controls">
+            <span class="badge badge-engine scope">Singleplayer</span>
+            <span class="badge badge-engine ai">AI Assisted</span>
+            <a class="btn btn-primary install" aria-disabled="true" title="Packaging Soon" data-link="notalaskamods://install/cat-army">Install with Mod Manager</a>
+            <label><input type="checkbox" value="cat-army"> Add to Crew Pack</label>
+            <a class="manual" title="Packaging Soon">Manual ZIP</a>
+          </div>
         </div>
       </article>
 
-      <article class="card" data-tags="unity packaging">
+      <article class="card" data-id="crack-five-player" data-version="1.0.0" data-status="packaging" data-tags="unity packaging">
         <img class="card-thumb" src="media/crack-egg-skip.jpg" alt="CRACK modded speedrun and player cap patch screenshot" loading="lazy">
         <div class="card-body">
           <div>
@@ -416,14 +514,21 @@
             <a href="https://youtu.be/LRhAsHe_I0o">Watch Video</a>
             <a href="crack-review.html">Read Review</a>
           </div>
+          <div class="controls">
+            <span class="badge badge-engine scope">Host-Only</span>
+            <span class="badge badge-engine ai">AI Assisted</span>
+            <a class="btn btn-primary install" aria-disabled="true" title="Packaging Soon" data-link="notalaskamods://install/crack-five-player">Install with Mod Manager</a>
+            <label><input type="checkbox" value="crack-five-player"> Add to Crew Pack</label>
+            <a class="manual" title="Packaging Soon">Manual ZIP</a>
+          </div>
         </div>
       </article>
     </div>
 
     <section class="rules-strip" aria-label="How NotAlaska Mods Work">
       <div class="rule-box">
-        <b>1. Clean Own-Code Runtime Mods</b>
-        <p>Public drops ship our own clean runtime scripts and plugins only. Zero copyrighted third-party movie rips and zero redistributed base game files.</p>
+        <b>1. Open-Source &amp; Verifiable Mods</b>
+        <p>Every public mod is SHA-256 verified, ships with plain readable scripts (<code>.gd</code> / <code>.lua</code>), and includes a Manual ZIP alongside 1-click Mod Manager installs.</p>
       </div>
       <div class="rule-box">
         <b>2. Always Fair to Indie Devs</b>
@@ -445,28 +550,113 @@
         <a href="https://discord.gg/GxPUpH9Mrn">Discord</a>
       </div>
     </footer>
+    <aside class="crew" id="crewBar" aria-label="Crew Modpack Bar" hidden>
+      <b id="selected" aria-live="polite"></b>
+      <button class="btn btn-secondary" id="clearPack">Clear</button>
+      <button class="btn btn-primary" id="copyCode">Copy Discord Code</button>
+      <a class="btn btn-secondary" id="openPack">1-Click Open Pack in Manager</a>
+      <small id="crewNote" role="status"></small>
+      <input id="code" readonly aria-label="Crew Code" hidden>
+    </aside>
   </div>
 
   <script>
-    (function () {
-      var btns = document.querySelectorAll('.filter-btn');
-      var cards = document.querySelectorAll('#modGrid .card');
-      btns.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          btns.forEach(function (b) { b.classList.remove('active'); });
-          btn.classList.add('active');
-          var filter = btn.getAttribute('data-filter');
-          cards.forEach(function (card) {
-            var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
-            if (filter === 'all' || tags.indexOf(filter) !== -1) {
-              card.classList.remove('hidden');
-            } else {
-              card.classList.add('hidden');
-            }
-          });
-        });
-      });
-    })();
+  (() => {
+    'use strict';
+    const byId = id => document.getElementById(id);
+    const cards = [...document.querySelectorAll('#modGrid .card')];
+    const buttons = [...document.querySelectorAll('.filter-btn')];
+    let filter='all', seq=0;
+    const selected=()=>cards.filter(c=>c.querySelector('input').checked);
+    function filterCards(){
+      const q=byId('search').value.trim().toLowerCase();
+      let count=0;
+      for(const card of cards){
+        const match=(!q || card.dataset.search.includes(q)) &&
+          (filter==='all'||card.dataset.tags.split(' ').includes(filter));
+        card.classList.toggle('hidden',!match);
+        if(match) count++;
+      }
+      byId('noResults').hidden=count>0;
+    }
+    async function encodePack(mods){
+      const payload=JSON.stringify({v:1,name:'NotAlaska Crew',mods});
+      const stream=new Blob([payload]).stream().pipeThrough(new CompressionStream('deflate-raw'));
+      const bytes=new Uint8Array(await new Response(stream).arrayBuffer());
+      return 'NA1-'+btoa(String.fromCharCode(...bytes)).replaceAll('+','-').replaceAll('/','_').replace(/=+$/,'');
+    }
+    async function updatePack(){
+      const generation=++seq, chosen=selected(), code=byId('code'), open=byId('openPack');
+      byId('crewBar').hidden=!chosen.length;
+      code.value=''; code.hidden=true; open.removeAttribute('href');
+      byId('copyCode').disabled=true;
+      if(!chosen.length)return;
+      byId('selected').textContent='Crew Modpack ? '+chosen.length+' selected';
+      byId('crewNote').textContent=chosen.some(c=>c.dataset.status!=='live')?
+        'Preview only until all selected mods are released.':'Review the pack in the manager before installing.';
+      try{
+        const value=await encodePack(chosen.map(c=>({id:c.dataset.id,version:c.dataset.version})));
+        if(generation!==seq)return;
+        code.value=value;
+        open.href='notalaskamods://pack/'+value;
+        byId('copyCode').disabled=false;
+      }catch{
+        if(generation===seq)byId('crewNote').textContent='Crew Codes require a browser with raw DEFLATE support, such as current Chrome.';
+      }
+    }
+    byId('copyCode').onclick=async()=>{
+      const field=byId('code');
+      try{await navigator.clipboard.writeText(field.value);byId('crewNote').textContent='Crew Code copied.';}
+      catch{field.hidden=false;field.select();byId('crewNote').textContent='Press Ctrl+C to copy the highlighted code.';}
+    };
+    byId('clearPack').onclick=()=>{selected().forEach(c=>c.querySelector('input').checked=false);updatePack();};
+    byId('search').oninput=filterCards;
+    buttons.forEach(b=>b.onclick=()=>{
+      filter=b.dataset.filter;
+      buttons.forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b));});
+      filterCards();
+    });
+    const secure=s=>typeof s==='string' && /^https:\/\/[^\s]+$/i.test(s);
+    function hydrate(registry){
+      if(registry.schema_version!==1||!Array.isArray(registry.mods))return;
+      if(secure(registry.manager?.download_url))byId('managerDownload').href=registry.manager.download_url;
+      for(const card of cards){
+        const m=registry.mods.find(x=>x.id===card.dataset.id);
+        if(!m||!['collab','packaging','live'].includes(m.status)||!/^\d+\.\d+\.\d+$/.test(m.version))continue;
+        if(m.status==='live'&&(!secure(m.download_url)||!/^[a-f0-9]{64}$/i.test(m.sha256)))continue;
+        const live=m.status==='live', install=card.querySelector('.install'), manual=card.querySelector('.manual');
+        card.dataset.version=m.version;card.dataset.status=m.status;
+        card.dataset.tags=m.engine.split('-')[0]+' '+m.status;
+        const badge=card.querySelector('.badge');
+        badge.textContent=live?'Ready to Install':m.status==='collab'?'Official Steam Collab In Talks':m.id==='sandwich-banana-heads'?'Release #1: Packaging for Nexus & Direct':'Packaging Soon';
+        badge.classList.toggle('badge-collab',live||m.status==='collab');
+        if(live){
+          install.href='notalaskamods://install/'+m.id;install.removeAttribute('aria-disabled');install.title='Install v'+m.version;
+          manual.href=m.download_url;manual.title='Download ZIP';
+        }else{
+          install.removeAttribute('href');manual.removeAttribute('href');
+          install.setAttribute('aria-disabled','true');install.title=manual.title='Packaging Soon';
+        }
+        card.querySelector('.scope').textContent=({'host-only':'Host-Only','all-players':'All Friends',singleplayer:'Singleplayer'})[m.multiplayer_scope]||'';
+        card.querySelector('.ai').hidden=!m.ai_assisted;
+        if(live && m.id==='sandwich-banana-heads'){
+          document.querySelector('.featured .badge').textContent='Ready to Install';
+          document.querySelector('.featured p').textContent=m.summary;
+          document.querySelector('.manager p').textContent='Find Steam games, switch profiles and share a pack with the crew.';
+        }
+      }
+      filterCards();updatePack();
+    }
+    cards.forEach(card=>{
+      card.dataset.search=(card.querySelector('h3').textContent+' '+card.querySelector('p').textContent).toLowerCase();
+      card.querySelector('input').onchange=updatePack;
+    });
+    filterCards();updatePack();
+    if(location.protocol!=='file:')fetch('mods-registry.json',{cache:'no-cache'}).then(r=>{
+      if(!r.ok)throw Error('Catalog offline');
+      return r.json();
+    }).then(hydrate).catch(()=>{/* Static catalog remains usable offline. */});
+  })();
   </script>
 </body>
 </html>
