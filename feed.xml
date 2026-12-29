@@ -7,7 +7,20 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
     <description>Indie horror and weird PC game reviews, pro-indie gaming news, and playable custom comedy mods from NotAlaska Games.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 11:20:00 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 -0800</lastBuildDate>
+    <item>
+      <title>Pummel Party Review: Giant bananas, weasel swarms and kicked for hacking</title>
+      <link>https://notalaskagames.github.io/pummel-party-review.html</link>
+      <guid isPermaLink="true">https://notalaskagames.github.io/pummel-party-review.html</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 -0800</pubDate>
+      <description>Pummel Party is a 4-8 player party game from Rebuilt Games on Steam. Here is what happened when Alaska injected live client-side banana and weasel mods mid-match.</description>
+      <media:content url="https://notalaskagames.github.io/media/pummel-party-weasels.jpg" medium="image" type="image/jpeg"/>
+      <enclosure url="https://notalaskagames.github.io/media/pummel-party-weasels.jpg" length="268806" type="image/jpeg"/>
+      <content:encoded><![CDATA[<p><img src="https://notalaskagames.github.io/media/pummel-party-weasels.jpg" alt="Pummel Party Review: Giant bananas, weasel swarms and kicked for hacking"/></p><p>Pummel Party is a 4-8 player online and local-multiplayer party game from Rebuilt Games on Steam, mixing chaotic board turns with dozens of PvP minigames built to wreck friendships. Across this 40-minute six-player session, the base match ran normally for everyone else while I injected custom client-side mods on my own screen only. First I replaced every player model on my screen with identical giant googly-eyed yellow bananas so I could no longer tell who anyone was: &quot;Everyone is just a banana as far as I&#x27;m concerned. The best part about this mod is it only hurts me.&quot; None of the giant bananas, weasel swarms, or visual chaos belong to Rebuilt Games&#x27; vanilla release; they are all my own local mods. Mid-match I started taking live weasel requests from my crew, filling the board and minigame arenas with business weasels, skateboarding weasels, Taco Bell speech bubbles, and a giant flying sandworm until I yelled &quot;Dude, there&#x27;s so many weasels!&quot; and tanked my own frame rate trying to add ray tracing. By the finale, after one last cheeky first-place tweak, the host ended the night cleanly: &quot;Alright, I kicked him for hacking.&quot; Even underneath all the local mod nonsense, Pummel Party still shines as a fast, loud six-player board-and-minigame staple.</p><p><a href="https://notalaskagames.github.io/pummel-party-review.html">Read full review on NotAlaska Games</a> | <a href="https://www.youtube.com/watch?v=Dwrw33HEaQE">Watch on YouTube</a></p>]]></content:encoded>
+      <category>Indie Game Reviews</category>
+      <category>PC Gaming</category>
+      <category>NotAlaska Games</category>
+    </item>
     <item>
       <title>Indie News: Steam Winter Sale 2026 Final Week: Why Small Indie Devs Need More Than Front-Page Luck</title>
       <link>https://notalaskagames.github.io/indie-news-2026-12-28-steam-winter-sale-indie-devs.html</link>
