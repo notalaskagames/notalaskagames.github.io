@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>NotAlaska Mods — Custom Indie Game Comedy Mods</title>
+    <link>https://notalaskagames.github.io/mods.html</link>
+    <atom:link href="https://notalaskagames.github.io/mods-feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+    <description>Playable custom Godot, Unity BepInEx, and Unreal UE4SS comedy mods plus NotAlaska Mod Manager.</description>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 28 Dec 2026 09:40:00 -0800</lastBuildDate>
+    <item>
+      <title>Arachnid Mods Live: House-Deleting Shotgun &amp; Spider Coachella Godot mod</title>
+      <link>https://notalaskagames.github.io/arachnid-mods.html</link>
+      <guid isPermaLink="true">https://notalaskagames.github.io/arachnid-mods.html</guid>
+      <pubDate>Mon, 28 Dec 2026 09:40:00 -0800</pubDate>
+      <description>Download the live Arachnid game mod for Windows (Godot native override, no BepInEx or UE4SS needed): house-deleting shotgun, jumping, Squidward footsteps, raining men, and Spider Coachella with 1-click vanilla restore.</description>
+      <media:content url="https://notalaskagames.github.io/media/arachnid-house-fire.jpg" medium="image" type="image/jpeg"/>
+      <enclosure url="https://notalaskagames.github.io/media/arachnid-house-fire.jpg" length="59446" type="image/jpeg"/>
+      <content:encoded><![CDATA[<p><img src="https://notalaskagames.github.io/media/arachnid-house-fire.jpg" alt="Arachnid Mods | House-Deleting Shotgun &amp; Spider Coachella Godot Mod Download"/></p><p>Download the live Arachnid game mod for Windows (Godot native override, no BepInEx or UE4SS needed): house-deleting shotgun, jumping, Squidward footsteps, raining men, and Spider Coachella with 1-click vanilla restore.</p><p><a href="https://notalaskagames.github.io/arachnid-mods.html">Mod Details &amp; Install Instructions</a> | <a href="https://www.youtube.com/watch?v=jJaV_j7UFfY">Watch Gameplay Video</a></p>]]></content:encoded>
+      <category>Indie Game Mods</category>
+      <category>Game Mods</category>
+      <category>NotAlaska Mods</category>
+    </item>
+    <item>
+      <title>NotAlaska Mods Live: Arachnid Godot Mod &amp; NotAlaska Mod Manager</title>
+      <link>https://notalaskagames.github.io/mods.html</link>
+      <guid isPermaLink="true">https://notalaskagames.github.io/mods.html#mods-v1</guid>
+      <pubDate>Mon, 28 Dec 2026 09:40:00 -0800</pubDate>
+      <description>Download safe, reversible weird indie game mods, indie game comedy mods, and NotAlaska Mod Manager for Windows. First live drop: Arachnid game mod (Godot house-deleting shotgun and Spider Coachella) for modded indie games.</description>
+      <media:content url="https://notalaskagames.github.io/media/arachnid-house-fire.jpg" medium="image" type="image/jpeg"/>
+      <enclosure url="https://notalaskagames.github.io/media/arachnid-house-fire.jpg" length="59446" type="image/jpeg"/>
+      <content:encoded><![CDATA[<p><img src="https://notalaskagames.github.io/media/arachnid-house-fire.jpg" alt="NotAlaska Mods"/></p><p>Download safe, reversible weird indie game mods, indie game comedy mods, and NotAlaska Mod Manager for Windows. First live drop: Arachnid game mod (Godot house-deleting shotgun and Spider Coachella) for modded indie games.</p><p><a href="https://notalaskagames.github.io/mods.html">Browse NotAlaska Mods &amp; 1-Click Mod Manager</a></p>]]></content:encoded>
+      <category>Indie Game Mods</category>
+      <category>PC Modding</category>
+      <category>NotAlaska Mods</category>
+    </item>
+    <item>
+      <title>All Rats on Deck Mods Guide: Flying Steamboat &amp; Frog Pirates Unity co-op mod (Packaging Soon)</title>
+      <link>https://notalaskagames.github.io/all-rats-on-deck-mods.html</link>
+      <guid isPermaLink="true">https://notalaskagames.github.io/all-rats-on-deck-mods.html</guid>
+      <pubDate>Mon, 28 Dec 2026 09:40:00 -0800</pubDate>
+      <description>How to mod All Rats on Deck (Steam 4536480) with Unity BepInEx 5: flying paddle steamboat, rival airborne frog pirates, frog captain takeover, and groaning steam whistle (Packaging Soon on NotAlaska Mods).</description>
+      <media:content url="https://notalaskagames.github.io/media/allrats2-fly.jpg" medium="image" type="image/jpeg"/>
+      <enclosure url="https://notalaskagames.github.io/media/allrats2-fly.jpg" length="47179" type="image/jpeg"/>
+      <content:encoded><![CDATA[<p><img src="https://notalaskagames.github.io/media/allrats2-fly.jpg" alt="All Rats on Deck Mods | Flying Steamboat &amp; Frog Pirates Co-Op Mod Guide"/></p><p>How to mod All Rats on Deck (Steam 4536480) with Unity BepInEx 5: flying paddle steamboat, rival airborne frog pirates, frog captain takeover, and groaning steam whistle (Packaging Soon on NotAlaska Mods).</p><p><a href="https://notalaskagames.github.io/all-rats-on-deck-mods.html">Mod Details &amp; Install Instructions</a> | <a href="https://www.youtube.com/watch?v=N6ethKAVs-w">Watch Gameplay Video</a></p>]]></content:encoded>
+      <category>Indie Game Mods</category>
+      <category>Game Mods</category>
+      <category>NotAlaska Mods</category>
+    </item>
+    <item>
+      <title>CRACK Mods Guide: Host 5-Player Cap Patch &amp; Modded Egg Speedrun Unity mod (Packaging Soon)</title>
+      <link>https://notalaskagames.github.io/crack-mods.html</link>
+      <guid isPermaLink="true">https://notalaskagames.github.io/crack-mods.html</guid>
+      <pubDate>Mon, 28 Dec 2026 09:40:00 -0800</pubDate>
+      <description>How to mod CRACK (Steam 4312190) with Unity BepInEx 5: host-only 5-player co-op lobby cap patch and unranked modded egg-cracking physics chaos (Packaging Soon on NotAlaska Mods).</description>
+      <media:content url="https://notalaskagames.github.io/media/crack-egg-skip.jpg" medium="image" type="image/jpeg"/>
+      <enclosure url="https://notalaskagames.github.io/media/crack-egg-skip.jpg" length="108135" type="image/jpeg"/>
+      <content:encoded><![CDATA[<p><img src="https://notalaskagames.github.io/media/crack-egg-skip.jpg" alt="CRACK Mods | 5-Player Co-Op Cap Patch &amp; Egg Speedrun Unity Mod Guide"/></p><p>How to mod CRACK (Steam 4312190) with Unity BepInEx 5: host-only 5-player co-op lobby cap patch and unranked modded egg-cracking physics chaos (Packaging Soon on NotAlaska Mods).</p><p><a href="https://notalaskagames.github.io/crack-mods.html">Mod Details &amp; Install Instructions</a> | <a href="https://www.youtube.com/watch?v=LRhAsHe_I0o">Watch Gameplay Video</a></p>]]></content:encoded>
+      <category>Indie Game Mods</category>
+      <category>Game Mods</category>
+      <category>NotAlaska Mods</category>
+    </item>
+    <item>
+      <title>Find the Box Mods Guide: Hostile Boxes &amp; Hamster Horror Unity mod (Packaging Soon)</title>
+      <link>https://notalaskagames.github.io/find-the-box-mods.html</link>
+      <guid isPermaLink="true">https://notalaskagames.github.io/find-the-box-mods.html</guid>
+      <pubDate>Mon, 28 Dec 2026 09:40:00 -0800</pubDate>
+      <description>How to mod Find the Box (Steam 5208780) with Unity BepInEx 5: flips the cozy digging game into a horror chase with hunting boxes, sky abductions, and a giant hamster flood (Packaging Soon on NotAlaska Mods).</description>
+      <media:content url="https://notalaskagames.github.io/media/findbox-hamster-wall.gif" medium="image" type="image/gif"/>
+      <enclosure url="https://notalaskagames.github.io/media/findbox-hamster-wall.gif" length="2870518" type="image/gif"/>
+      <content:encoded><![CDATA[<p><img src="https://notalaskagames.github.io/media/findbox-hamster-wall.gif" alt="Find the Box Mods | Hostile Boxes &amp; Hamster Horror Unity Mod Guide"/></p><p>How to mod Find the Box (Steam 5208780) with Unity BepInEx 5: flips the cozy digging game into a horror chase with hunting boxes, sky abductions, and a giant hamster flood (Packaging Soon on NotAlaska Mods).</p><p><a href="https://notalaskagames.github.io/find-the-box-mods.html">Mod Details &amp; Install Instructions</a> | <a href="https://www.youtube.com/watch?v=yxymmqtVNvI">Watch Gameplay Video</a></p>]]></content:encoded>
+      <category>Indie Game Mods</category>
+      <category>Game Mods</category>
+      <category>NotAlaska Mods</category>
+    </item>
+    <item>
+      <title>FROG IS CRIME Mods Guide: Popeye Anchor Arms &amp; Mega Punch Unity mod (Packaging Soon)</title>
+      <link>https://notalaskagames.github.io/frog-is-crime-mods.html</link>
+      <guid isPermaLink="true">https://notalaskagames.github.io/frog-is-crime-mods.html</guid>
+      <pubDate>Mon, 28 Dec 2026 09:40:00 -0800</pubDate>
+      <description>How to mod FROG IS CRIME (Steam 5224030) with Unity BepInEx 5: Popeye Anchor Arms beer transformation, Olive Oil &amp; Bruno street rescue, and Mega Punch custom mod (Packaging Soon on NotAlaska Mods).</description>
+      <media:content url="https://notalaskagames.github.io/media/frog-popeye.jpg" medium="image" type="image/jpeg"/>
+      <enclosure url="https://notalaskagames.github.io/media/frog-popeye.jpg" length="71143" type="image/jpeg"/>
+      <content:encoded><![CDATA[<p><img src="https://notalaskagames.github.io/media/frog-popeye.jpg" alt="FROG IS CRIME Mods | Popeye Anchor Arms &amp; Mega Punch Mod Guide"/></p><p>How to mod FROG IS CRIME (Steam 5224030) with Unity BepInEx 5: Popeye Anchor Arms beer transformation, Olive Oil &amp; Bruno street rescue, and Mega Punch custom mod (Packaging Soon on NotAlaska Mods).</p><p><a href="https://notalaskagames.github.io/frog-is-crime-mods.html">Mod Details &amp; Install Instructions</a> | <a href="https://www.youtube.com/watch?v=QQlWe53SORM">Watch Gameplay Video</a></p>]]></content:encoded>
+      <category>Indie Game Mods</category>
+      <category>Game Mods</category>
+      <category>NotAlaska Mods</category>
+    </item>
+    <item>
+      <title>My Cat Scattered Games Mods Guide: Horse-Sized Cat Army &amp; ChaosCat Unity mod (Packaging Soon)</title>
+      <link>https://notalaskagames.github.io/my-cat-scattered-games-mods.html</link>
+      <guid isPermaLink="true">https://notalaskagames.github.io/my-cat-scattered-games-mods.html</guid>
+      <pubDate>Mon, 28 Dec 2026 09:40:00 -0800</pubDate>
+      <description>How to mod My Cat Scattered Games (Steam 4949400) with Unity BepInEx 5: ChaosCat infinite pockets, rideable horse-sized cat steeds, angry cat customers, and cat sorters (Packaging Soon on NotAlaska Mods).</description>
+      <media:content url="https://notalaskagames.github.io/media/mycat-cat-army.jpg" medium="image" type="image/jpeg"/>
+      <enclosure url="https://notalaskagames.github.io/media/mycat-cat-army.jpg" length="140794" type="image/jpeg"/>
+      <content:encoded><![CDATA[<p><img src="https://notalaskagames.github.io/media/mycat-cat-army.jpg" alt="My Cat Scattered Games Mods | Horse-Sized Cat Army &amp; ChaosCat Mod Guide"/></p><p>How to mod My Cat Scattered Games (Steam 4949400) with Unity BepInEx 5: ChaosCat infinite pockets, rideable horse-sized cat steeds, angry cat customers, and cat sorters (Packaging Soon on NotAlaska Mods).</p><p><a href="https://notalaskagames.github.io/my-cat-scattered-games-mods.html">Mod Details &amp; Install Instructions</a> | <a href="https://www.youtube.com/watch?v=fYaUs4FAZ20">Watch Gameplay Video</a></p>]]></content:encoded>
+      <category>Indie Game Mods</category>
+      <category>Game Mods</category>
+      <category>NotAlaska Mods</category>
+    </item>
+    <item>
+      <title>Pistol Cat Mods Guide: 20 Lookmaxxing Ghosts &amp; 100x Fart Rockets Unity mod (Packaging Soon)</title>
+      <link>https://notalaskagames.github.io/pistol-cat-mods.html</link>
+      <guid isPermaLink="true">https://notalaskagames.github.io/pistol-cat-mods.html</guid>
+      <pubDate>Mon, 28 Dec 2026 09:40:00 -0800</pubDate>
+      <description>How to mod Pistol Cat (Steam 4701810) with Unity BepInEx 5: 20 glowing lookmaxxing ghosts, 100x orbital fart propulsion, companion Felonia, and billion-dollar wallet mod (Packaging Soon on NotAlaska Mods).</description>
+      <media:content url="https://notalaskagames.github.io/media/pistolcat-ghosts.jpg" medium="image" type="image/jpeg"/>
+      <enclosure url="https://notalaskagames.github.io/media/pistolcat-ghosts.jpg" length="186493" type="image/jpeg"/>
+      <content:encoded><![CDATA[<p><img src="https://notalaskagames.github.io/media/pistolcat-ghosts.jpg" alt="Pistol Cat Mods | 20 Lookmaxxing Ghosts &amp; 100x Fart Rockets Mod Guide"/></p><p>How to mod Pistol Cat (Steam 4701810) with Unity BepInEx 5: 20 glowing lookmaxxing ghosts, 100x orbital fart propulsion, companion Felonia, and billion-dollar wallet mod (Packaging Soon on NotAlaska Mods).</p><p><a href="https://notalaskagames.github.io/pistol-cat-mods.html">Mod Details &amp; Install Instructions</a> | <a href="https://www.youtube.com/watch?v=i4nfb1TvG3s">Watch Gameplay Video</a></p>]]></content:encoded>
+      <category>Indie Game Mods</category>
+      <category>Game Mods</category>
+      <category>NotAlaska Mods</category>
+    </item>
+    <item>
+      <title>Sandwich Simulator Mods Guide: Giant Noodle People &amp; Banana Heads UE4SS mod (Packaging Soon)</title>
+      <link>https://notalaskagames.github.io/sandwich-simulator-mods.html</link>
+      <guid isPermaLink="true">https://notalaskagames.github.io/sandwich-simulator-mods.html</guid>
+      <pubDate>Mon, 28 Dec 2026 09:40:00 -0800</pubDate>
+      <description>How to mod Sandwich Simulator with Unreal Engine UE4SS Lua scripts: Giant Noodle People (6x legs, 3x jump, low gravity) and Banana Heads co-op mod from NotAlaska Mods (Release #2, Packaging Soon).</description>
+      <media:content url="https://notalaskagames.github.io/media/notalaska-banana.png" medium="image" type="image/png"/>
+      <enclosure url="https://notalaskagames.github.io/media/notalaska-banana.png" length="250836" type="image/png"/>
+      <content:encoded><![CDATA[<p><img src="https://notalaskagames.github.io/media/notalaska-banana.png" alt="Sandwich Simulator Mods | Giant Noodle People &amp; Banana Heads UE4SS Mod"/></p><p>How to mod Sandwich Simulator with Unreal Engine UE4SS Lua scripts: Giant Noodle People (6x legs, 3x jump, low gravity) and Banana Heads co-op mod from NotAlaska Mods (Release #2, Packaging Soon).</p><p><a href="https://notalaskagames.github.io/sandwich-simulator-mods.html">Mod Details &amp; Install Instructions</a> | <a href="https://www.youtube.com/watch?v=3a_4fxtXioo">Watch Gameplay Video</a></p>]]></content:encoded>
+      <category>Indie Game Mods</category>
+      <category>Game Mods</category>
+      <category>NotAlaska Mods</category>
+    </item>
+  </channel>
+</rss>

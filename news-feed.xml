@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>NotAlaska Games — Indie Game News</title>
+    <link>https://notalaskagames.github.io/news.html</link>
+    <atom:link href="https://notalaskagames.github.io/news-feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+    <description>Live-verified indie game news and pro-indie-dev commentary from NotAlaska Games.</description>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 28 Dec 2026 11:20:00 -0800</lastBuildDate>
+    <item>
+      <title>Indie News: Steam Winter Sale 2026 Final Week: Why Small Indie Devs Need More Than Front-Page Luck</title>
+      <link>https://notalaskagames.github.io/indie-news-2026-12-28-steam-winter-sale-indie-devs.html</link>
+      <guid isPermaLink="true">https://notalaskagames.github.io/indie-news-2026-12-28-steam-winter-sale-indie-devs.html</guid>
+      <pubDate>Mon, 28 Dec 2026 11:20:00 -0800</pubDate>
+      <description>Steam Winter Sale 2026 runs through January 4 and Steam Awards voting closes January 2. Here is why wishlists, demos, and honest reviews matter most for solo and small indie teams right now.</description>
+      <media:content url="https://notalaskagames.github.io/media/machine-party-arena.jpg" medium="image" type="image/jpeg"/>
+      <enclosure url="https://notalaskagames.github.io/media/machine-party-arena.jpg" length="262402" type="image/jpeg"/>
+      <content:encoded><![CDATA[<p><img src="https://notalaskagames.github.io/media/machine-party-arena.jpg" alt="Four-player indie minigame arena in Machine Party by Mike Klubnika and GDeavid"/></p><p>The Steam Winter Sale 2026 is officially in its final stretch, running through January 4, 2027 at 10 AM PT. Right alongside it, voting for The 2026 Steam Awards stays open until January 2, 2027 at 10 AM PT. A handful of huge indie-rooted breakouts like Slay the Spire 2, Palworld, Valheim, and Project Zomboid fought their way onto this year&#x27;s finalist ballots, which is great to see.</p><p>Still, open the Steam front page during the last week of December and most of the screen belongs to massive AAA catalogs and decade-old franchise bundles. Solo developers and two-person indie teams do not have giant holiday ad budgets to push past that wall, even when their games are way funnier and more original than half the headliners.</p><p>Here is my blunt take after spending the whole year playing, reviewing, and modding small Steam releases: big studios will survive January no matter what you buy this week, while small indie devs live or die on post-sale momentum. Once the Winter Sale banner comes down on January 4, Steam keeps surfacing small games that picked up real wishlists, demo downloads, and honest player reviews.</p><p>If you want to back indie devs before the sale wraps up, three tiny habits beat everything else. First, click past page one and wishlist weird games you cannot buy today, because wishlists directly tell Steam who to notify on launch and update days. Second, try free demos from tiny teams and tell your friend group Discord when one clicks. Third, leave an honest two-sentence Steam review after you play, since early review counts unlock huge store visibility for micro-studios.</p><p>Small teams are still the ones taking real creative swings. Over the last few weeks alone we played unmodded four-player minigame traps in Machine Party (Mike Klubnika and GDeavid), slapstick ragdoll sandboxes in Nutshot Simulator (Daniel X Moore), PSX spider horror in Arachnid (Dead Space Studios), and chaotic 2D street jobs in FROG IS CRIME (ANTENNA GAMES). Every single one has more personality than a safe corporate sequel.</p><p>Cast your Steam Awards votes before January 2, grab one weird indie game you have never heard of before January 4, and leave a review for a small dev whose work made you laugh this year.</p><p><a href="https://notalaskagames.github.io/indie-news-2026-12-28-steam-winter-sale-indie-devs.html">Read full article on NotAlaska Games</a></p>]]></content:encoded>
+      <category>Indie Games News</category>
+      <category>PC Gaming</category>
+      <category>NotAlaska Games</category>
+    </item>
+  </channel>
+</rss>
