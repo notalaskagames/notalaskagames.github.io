@@ -162,3 +162,19 @@ footer {
 @media (max-width: 600px) {
   .grid, .cards { grid-template-columns: 1fr; }
 }
+.aio-summary {
+  padding: 13px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  font-size: 15.5px;
+  margin: 0 0 18px;
+}
+.discord-cta {
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--ok);
+  background: linear-gradient(135deg, rgba(56,211,159,0.12), rgba(15,23,56,0.92));
+  margin: 22px 0;
+  font-size: 15px;
+}
