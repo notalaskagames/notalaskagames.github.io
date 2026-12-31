@@ -17,6 +17,12 @@
       "version": "5.4.23.2",
       "download_url": "https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.2/BepInEx_win_x64_5.4.23.2.zip",
       "sha256": null
+    },
+    {
+      "id": "bepinex6-il2cpp-be794",
+      "version": "6.0.0-be.794",
+      "download_url": "https://builds.bepinex.dev/projects/bepinex_be",
+      "sha256": null
     }
   ],
   "mods": [
@@ -53,6 +59,39 @@
         "mods/stamina.gd",
         "mods/steps.gd",
         "override.cfg"
+      ]
+    },
+    {
+      "id": "long-voyage-taco-bell-pirate-pack",
+      "name": "Long Voyage: Peg-Leg Pirates, Crunchwrap Madness & Chihuahua Kraken",
+      "game": "Long Voyage",
+      "steam_app_id": 5009230,
+      "steam_folder_name": "Before Landfall",
+      "engine": "unity-bepinex6-il2cpp",
+      "version": "1.0.0",
+      "status": "live",
+      "multiplayer_scope": "singleplayer",
+      "ai_assisted": true,
+      "summary": "All-in-one Unity 6.3 IL2CPP comedy mod pack: 1st-person and quad-peg crew limbs, playable 3D Hurdy-Gurdy, unlimited barrel stacking + universal Q throw, 250x Turbo Steering Wheel, mind-blowing Taco Bell Crunchwrap Supremes, New World Taco Bell Cantina Island, and a 45m Taco Bell Chihuahua Kraken crew harpoon battle finale.",
+      "youtube_url": null,
+      "review_url": null,
+      "thumbnail_url": "media/long-voyage-taco-bell-cantina.jpg",
+      "download_url": "https://github.com/notalaskagames/notalaskagames.github.io/releases/download/mods-v1/long-voyage-taco-bell-pirate-pack-1.0.0.zip",
+      "sha256": "f4ca39de667885ed4f3a598f6ad3c9d550d4c3e20a21e6a24f8e515d5d09ec70",
+      "loader_id": "bepinex6-il2cpp-be794",
+      "install_subdir": "",
+      "ue4ss_mod_name": null,
+      "files_hint": [
+        "README.txt",
+        "BepInEx/plugins/NotAlaskaLiveHost.dll",
+        "BepInEx/hotmods/autoload/PegLegs.dll",
+        "BepInEx/hotmods/autoload/CrewPegLegs.dll",
+        "BepInEx/hotmods/autoload/VoyageBuffs.dll",
+        "BepInEx/hotmods/autoload/HurdyGurdy.dll",
+        "BepInEx/hotmods/autoload/TacoBellMod.dll",
+        "BepInEx/hotmods/autoload/TacoBellCantina.dll",
+        "BepInEx/hotmods/autoload/ChihuahuaKraken.dll",
+        "BepInEx/hotmods/autoload/TurboHelm.dll"
       ]
     },
     {
